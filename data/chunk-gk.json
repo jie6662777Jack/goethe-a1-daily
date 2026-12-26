@@ -1,0 +1,1302 @@
+[
+ [
+  "der Garten",
+  "die Gärten",
+  "花园",
+  "名词",
+  "住房",
+  "Unser Garten ist klein.",
+  "我们的花园很小。",
+  0
+ ],
+ [
+  "der Gast",
+  "die Gäste",
+  "客人",
+  "名词",
+  "个人家庭",
+  "Heute kommt ein Gast.",
+  "今天来一位客人。",
+  0
+ ],
+ [
+  "geben",
+  "",
+  "给",
+  "动词",
+  "日常动词",
+  "Ich gebe dir das Buch.",
+  "我把书给你。",
+  1
+ ],
+ [
+  "geboren",
+  "",
+  "出生的",
+  "形容词",
+  "个人家庭",
+  "Anna ist in Berlin geboren.",
+  "安娜出生在柏林。",
+  0
+ ],
+ [
+  "das Geburtsjahr",
+  "die Geburtsjahre",
+  "出生年份",
+  "名词",
+  "个人家庭",
+  "Mein Geburtsjahr ist 2000.",
+  "我的出生年份是2000年。",
+  0
+ ],
+ [
+  "der Geburtsort",
+  "die Geburtsorte",
+  "出生地",
+  "名词",
+  "个人家庭",
+  "Mein Geburtsort ist Peking.",
+  "我的出生地是北京。",
+  0
+ ],
+ [
+  "der Geburtstag",
+  "die Geburtstage",
+  "生日",
+  "名词",
+  "个人家庭",
+  "Heute ist mein Geburtstag.",
+  "今天是我的生日。",
+  1
+ ],
+ [
+  "gefallen",
+  "",
+  "喜欢；合意",
+  "动词",
+  "日常动词",
+  "Der Deutschkurs gefällt mir.",
+  "我喜欢这门德语课。",
+  1
+ ],
+ [
+  "gegen",
+  "",
+  "对着；反对",
+  "介词",
+  "语法小词",
+  "Wir spielen gegen euch.",
+  "我们和你们对打。",
+  1
+ ],
+ [
+  "gehen",
+  "",
+  "走；去",
+  "动词",
+  "日常动词",
+  "Ich gehe zum Deutschkurs.",
+  "我去上德语课。",
+  1
+ ],
+ [
+  "gehören",
+  "",
+  "属于",
+  "动词",
+  "日常动词",
+  "Das Handy gehört mir.",
+  "这部手机是我的。",
+  0
+ ],
+ [
+  "das Geld",
+  "",
+  "钱",
+  "名词",
+  "购物金钱",
+  "Ich habe kein Geld.",
+  "我没有钱。",
+  1
+ ],
+ [
+  "das Gemüse",
+  "",
+  "蔬菜",
+  "名词",
+  "食物饮料",
+  "Ich koche Gemüse.",
+  "我做蔬菜。",
+  0
+ ],
+ [
+  "das Gepäck",
+  "",
+  "行李",
+  "名词",
+  "出行交通",
+  "Mein Gepäck ist schwer.",
+  "我的行李很重。",
+  1
+ ],
+ [
+  "gerade",
+  "",
+  "刚刚；正好",
+  "副词",
+  "语法小词",
+  "Ich lerne gerade Deutsch.",
+  "我正在学德语。",
+  0
+ ],
+ [
+  "geradeaus",
+  "",
+  "一直往前",
+  "副词",
+  "出行交通",
+  "Gehen Sie geradeaus.",
+  "请一直往前走。",
+  1
+ ],
+ [
+  "gern(e)",
+  "",
+  "喜欢（做）",
+  "副词",
+  "语法小词",
+  "Ich lerne gern Deutsch.",
+  "我喜欢学德语。",
+  1
+ ],
+ [
+  "das Geschäft",
+  "die Geschäfte",
+  "商店；生意",
+  "名词",
+  "购物金钱",
+  "Das Geschäft ist offen.",
+  "商店开着门。",
+  1
+ ],
+ [
+  "das Geschenk",
+  "die Geschenke",
+  "礼物",
+  "名词",
+  "休闲娱乐",
+  "Das Geschenk ist für dich.",
+  "礼物是给你的。",
+  0
+ ],
+ [
+  "die Geschwister",
+  "die Geschwister",
+  "兄弟姐妹",
+  "名词",
+  "个人家庭",
+  "Meine Geschwister wohnen hier.",
+  "我的兄弟姐妹住这里。",
+  0
+ ],
+ [
+  "das Gespräch",
+  "die Gespräche",
+  "谈话",
+  "名词",
+  "办事服务",
+  "Wir haben ein Gespräch.",
+  "我们有一场谈话。",
+  0
+ ],
+ [
+  "gestern",
+  "",
+  "昨天",
+  "副词",
+  "时间日期",
+  "Gestern war es kalt.",
+  "昨天很冷。",
+  1
+ ],
+ [
+  "gestorben",
+  "",
+  "去世的",
+  "形容词",
+  "个人家庭",
+  "Der Hund ist gestorben.",
+  "那只狗去世了。",
+  0
+ ],
+ [
+  "das Getränk",
+  "die Getränke",
+  "饮料",
+  "名词",
+  "食物饮料",
+  "Möchten Sie ein Getränk?",
+  "您想要饮料吗？",
+  1
+ ],
+ [
+  "das Gewicht",
+  "die Gewichte",
+  "重量",
+  "名词",
+  "其他日常",
+  "Das Paket hat ein Gewicht von zehn Kilo.",
+  "这个包裹重十公斤。",
+  0
+ ],
+ [
+  "gewinnen",
+  "",
+  "赢",
+  "动词",
+  "休闲娱乐",
+  "Sie gewinnt das Spiel.",
+  "她赢得这场比赛。",
+  0
+ ],
+ [
+  "das Glas",
+  "die Gläser",
+  "玻璃杯",
+  "名词",
+  "食物饮料",
+  "Ich trinke ein Glas Wasser.",
+  "我喝一杯水。",
+  1
+ ],
+ [
+  "glauben",
+  "",
+  "相信；认为",
+  "动词",
+  "日常动词",
+  "Ich glaube dir.",
+  "我相信你。",
+  1
+ ],
+ [
+  "gleich",
+  "",
+  "马上；相同",
+  "副词",
+  "时间日期",
+  "Ich bin gleich da.",
+  "我马上到。",
+  1
+ ],
+ [
+  "das Gleis",
+  "die Gleise",
+  "站台轨道",
+  "名词",
+  "出行交通",
+  "Ich warte am Gleis auf den Zug.",
+  "我在站台等火车。",
+  1
+ ],
+ [
+  "das Glück",
+  "",
+  "幸运；幸福",
+  "名词",
+  "其他日常",
+  "Ich habe viel Glück.",
+  "我很幸运。",
+  0
+ ],
+ [
+  "glücklich",
+  "",
+  "幸福的",
+  "形容词",
+  "形容描述",
+  "Ich bin sehr glücklich.",
+  "我很幸福。",
+  0
+ ],
+ [
+  "der Glückwunsch",
+  "die Glückwünsche",
+  "祝贺",
+  "名词",
+  "个人家庭",
+  "Herzlichen Glückwunsch!",
+  "祝贺你！",
+  0
+ ],
+ [
+  "der Grad",
+  "die Grade",
+  "度（温度）",
+  "名词",
+  "天气自然",
+  "Es sind zehn Grad.",
+  "气温十度。",
+  0
+ ],
+ [
+  "gratulieren",
+  "",
+  "祝贺",
+  "动词",
+  "个人家庭",
+  "Ich gratuliere dir.",
+  "我祝贺你。",
+  0
+ ],
+ [
+  "grillen",
+  "",
+  "烧烤",
+  "动词",
+  "食物饮料",
+  "Ich grille am Abend.",
+  "我晚上烧烤。",
+  0
+ ],
+ [
+  "groß",
+  "",
+  "大的；高的",
+  "形容词",
+  "形容描述",
+  "Das Haus ist groß.",
+  "房子很大。",
+  1
+ ],
+ [
+  "die Größe",
+  "die Größen",
+  "尺码；大小",
+  "名词",
+  "购物金钱",
+  "Welche Größe hast du?",
+  "你穿什么尺码？",
+  1
+ ],
+ [
+  "die Großeltern",
+  "die Großeltern",
+  "祖父母",
+  "名词",
+  "个人家庭",
+  "Meine Großeltern sind alt.",
+  "我的祖父母年纪大了。",
+  0
+ ],
+ [
+  "die Großmutter",
+  "die Großmütter",
+  "祖母；外婆",
+  "名词",
+  "个人家庭",
+  "Meine Großmutter kocht gut.",
+  "我奶奶（或外婆）做饭做得好。",
+  0
+ ],
+ [
+  "der Großvater",
+  "die Großväter",
+  "祖父；外公",
+  "名词",
+  "个人家庭",
+  "Mein Großvater liest viel.",
+  "我爷爷（或外公）读很多书。",
+  0
+ ],
+ [
+  "die Gruppe",
+  "die Gruppen",
+  "小组；团体",
+  "名词",
+  "工作学习",
+  "Ich lerne Deutsch in einer Gruppe.",
+  "我在一个小组里学德语。",
+  0
+ ],
+ [
+  "der Gruß",
+  "die Grüße",
+  "问候",
+  "名词",
+  "个人家庭",
+  "Ich schicke dir einen Gruß aus Berlin.",
+  "我从 Berlin 向你送上问候。",
+  0
+ ],
+ [
+  "gültig",
+  "",
+  "有效的",
+  "形容词",
+  "办事服务",
+  "Die Karte ist gültig.",
+  "这张卡有效。",
+  0
+ ],
+ [
+  "günstig",
+  "",
+  "便宜的；优惠的",
+  "形容词",
+  "购物金钱",
+  "Das Handy ist günstig.",
+  "这手机便宜。",
+  1
+ ],
+ [
+  "gut",
+  "",
+  "好的",
+  "形容词",
+  "形容描述",
+  "Ich koche gut.",
+  "我做饭做得好。",
+  1
+ ],
+ [
+  "das Haar",
+  "die Haare",
+  "头发",
+  "名词",
+  "健康身体",
+  "Ihr Haar ist lang.",
+  "她的头发很长。",
+  0
+ ],
+ [
+  "haben",
+  "",
+  "有",
+  "动词",
+  "日常动词",
+  "Ich habe heute einen Deutschkurs.",
+  "我今天有德语课。",
+  1
+ ],
+ [
+  "das Hähnchen",
+  "die Hähnchen",
+  "鸡肉；小鸡",
+  "名词",
+  "食物饮料",
+  "Ich esse gern Hähnchen.",
+  "我喜欢吃鸡肉。",
+  0
+ ],
+ [
+  "die Halbpension",
+  "",
+  "半食宿",
+  "名词",
+  "出行交通",
+  "Wir nehmen Halbpension.",
+  "我们订半食宿。",
+  0
+ ],
+ [
+  "die Halle",
+  "die Hallen",
+  "大厅",
+  "名词",
+  "住房",
+  "Die Halle ist groß.",
+  "大厅很大。",
+  0
+ ],
+ [
+  "hallo",
+  "",
+  "你好",
+  "短语",
+  "个人家庭",
+  "Hallo, wie geht es dir?",
+  "你好，你怎么样？",
+  1
+ ],
+ [
+  "halten",
+  "",
+  "停；拿住",
+  "动词",
+  "日常动词",
+  "Ich halte mein Handy in der Hand.",
+  "我手里拿着手机。",
+  0
+ ],
+ [
+  "die Haltestelle",
+  "die Haltestellen",
+  "车站（公交）",
+  "名词",
+  "出行交通",
+  "Ich warte an der Haltestelle auf den Bus.",
+  "我在公交站等公交车。",
+  1
+ ],
+ [
+  "die Hand",
+  "die Hände",
+  "手",
+  "名词",
+  "健康身体",
+  "Meine Hand ist kalt.",
+  "我的手很冷。",
+  1
+ ],
+ [
+  "das Handy",
+  "die Handys",
+  "手机",
+  "名词",
+  "其他日常",
+  "Ich lerne Deutsch mit meinem Handy.",
+  "我用手机学德语。",
+  1
+ ],
+ [
+  "das Haus",
+  "die Häuser",
+  "房子",
+  "名词",
+  "住房",
+  "Das Haus hat drei Zimmer.",
+  "房子有三间房。",
+  1
+ ],
+ [
+  "die Hausaufgabe",
+  "die Hausaufgaben",
+  "家庭作业",
+  "名词",
+  "工作学习",
+  "Ich mache die Hausaufgabe.",
+  "我做家庭作业。",
+  1
+ ],
+ [
+  "die Hausfrau / der Hausmann",
+  "die Hausfrauen / die Hausmänner",
+  "家庭主妇/主夫",
+  "名词",
+  "个人家庭",
+  "Sie ist Hausfrau.",
+  "她是家庭主妇。",
+  0
+ ],
+ [
+  "die Heimat",
+  "",
+  "家乡；故乡",
+  "名词",
+  "个人家庭",
+  "China ist meine Heimat.",
+  "中国是我的故乡。",
+  0
+ ],
+ [
+  "heiraten",
+  "",
+  "结婚",
+  "动词",
+  "个人家庭",
+  "Anna und Tom heiraten im Mai.",
+  "安娜和汤姆五月结婚。",
+  0
+ ],
+ [
+  "heißen",
+  "",
+  "叫（名字）",
+  "动词",
+  "个人家庭",
+  "Ich heiße Tom.",
+  "我叫Jack。",
+  1
+ ],
+ [
+  "helfen",
+  "",
+  "帮助",
+  "动词",
+  "日常动词",
+  "Ich helfe gern.",
+  "我乐于帮忙。",
+  1
+ ],
+ [
+  "hell",
+  "",
+  "明亮的",
+  "形容词",
+  "形容描述",
+  "Mein Zimmer ist hell.",
+  "我的房间很明亮。",
+  0
+ ],
+ [
+  "der Herd",
+  "die Herde",
+  "炉灶",
+  "名词",
+  "住房",
+  "Als Koch koche ich am Herd.",
+  "作为厨师，我在炉灶前做饭。",
+  0
+ ],
+ [
+  "der Herr",
+  "die Herren",
+  "先生",
+  "名词",
+  "个人家庭",
+  "Herr Wang ist Lehrer.",
+  "王先生是老师。",
+  1
+ ],
+ [
+  "herzlich",
+  "",
+  "衷心的；热烈的",
+  "形容词",
+  "形容描述",
+  "Herzlich willkommen!",
+  "热烈欢迎！",
+  0
+ ],
+ [
+  "heute",
+  "",
+  "今天",
+  "副词",
+  "时间日期",
+  "Heute gehe ich zum Deutschkurs.",
+  "我今天去上德语课。",
+  1
+ ],
+ [
+  "hier",
+  "",
+  "这里",
+  "副词",
+  "语法小词",
+  "Ich wohne hier in Berlin.",
+  "我住在这里，在 Berlin。",
+  1
+ ],
+ [
+  "die Hilfe",
+  "",
+  "帮助",
+  "名词",
+  "办事服务",
+  "Ich brauche Hilfe im Deutschkurs.",
+  "我在德语课上需要帮助。",
+  1
+ ],
+ [
+  "hinten",
+  "",
+  "在后面",
+  "副词",
+  "出行交通",
+  "Ich sitze im Bus hinten.",
+  "我坐在公交车的后部。",
+  0
+ ],
+ [
+  "das Hobby",
+  "die Hobbys",
+  "爱好",
+  "名词",
+  "休闲娱乐",
+  "Mein Hobby ist Fußball.",
+  "我的爱好是足球。",
+  0
+ ],
+ [
+  "hoch",
+  "",
+  "高的",
+  "形容词",
+  "形容描述",
+  "Der Baum ist hoch.",
+  "树很高。",
+  0
+ ],
+ [
+  "die Hochzeit",
+  "die Hochzeiten",
+  "婚礼",
+  "名词",
+  "个人家庭",
+  "Die Hochzeit ist am Samstag.",
+  "婚礼在周六。",
+  0
+ ],
+ [
+  "holen",
+  "",
+  "取；拿来",
+  "动词",
+  "日常动词",
+  "Ich hole Wasser.",
+  "我去拿水。",
+  1
+ ],
+ [
+  "hören",
+  "",
+  "听",
+  "动词",
+  "日常动词",
+  "Ich höre deutsche Sätze im Kurs.",
+  "我在课上听德语句子。",
+  1
+ ],
+ [
+  "das Hotel",
+  "die Hotels",
+  "酒店",
+  "名词",
+  "出行交通",
+  "Das Hotel ist am Bahnhof.",
+  "酒店在火车站旁。",
+  1
+ ],
+ [
+  "der Hund",
+  "die Hunde",
+  "狗",
+  "名词",
+  "其他日常",
+  "Der Hund spielt im Garten.",
+  "狗在花园里玩。",
+  1
+ ],
+ [
+  "der Hunger",
+  "",
+  "饿；饥饿",
+  "名词",
+  "健康身体",
+  "Ich habe Hunger und esse ein Brötchen.",
+  "我饿了，吃一个小面包。",
+  1
+ ],
+ [
+  "ich",
+  "",
+  "我",
+  "代词",
+  "语法小词",
+  "Ich bin Tom.",
+  "我是 Tom。",
+  1
+ ],
+ [
+  "ihr / ihm / ihn",
+  "",
+  "她/他（宾格等）",
+  "代词",
+  "语法小词",
+  "Ich sehe ihn heute.",
+  "我今天看见他。",
+  0
+ ],
+ [
+  "immer",
+  "",
+  "总是",
+  "副词",
+  "时间日期",
+  "Ich trinke morgens immer Kaffee.",
+  "我早上总是喝咖啡。",
+  1
+ ],
+ [
+  "in",
+  "",
+  "在……里；去",
+  "介词",
+  "语法小词",
+  "Das Buch ist in der Tasche.",
+  "书在包里。",
+  1
+ ],
+ [
+  "die Information",
+  "die Informationen",
+  "信息；问讯处",
+  "名词",
+  "办事服务",
+  "Ich brauche Informationen.",
+  "我需要一些信息。",
+  1
+ ],
+ [
+  "international",
+  "",
+  "国际的",
+  "形容词",
+  "形容描述",
+  "Das ist ein internationales Fest.",
+  "这是一个国际节日。",
+  0
+ ],
+ [
+  "das Internet",
+  "",
+  "互联网",
+  "名词",
+  "其他日常",
+  "Ich lerne Deutsch im Internet.",
+  "我在网上学德语。",
+  1
+ ],
+ [
+  "ja",
+  "",
+  "是的",
+  "副词",
+  "语法小词",
+  "Ja, das stimmt.",
+  "是的，没错。",
+  1
+ ],
+ [
+  "die Jacke",
+  "die Jacken",
+  "夹克；外套",
+  "名词",
+  "购物金钱",
+  "Im Winter trage ich eine Jacke.",
+  "冬天我穿外套。",
+  1
+ ],
+ [
+  "jeder",
+  "",
+  "每个",
+  "代词",
+  "语法小词",
+  "Ich übe jeden Tag Deutsch.",
+  "我每天练习德语。",
+  1
+ ],
+ [
+  "jetzt",
+  "",
+  "现在",
+  "副词",
+  "时间日期",
+  "Jetzt lerne ich Deutsch.",
+  "我现在学德语。",
+  1
+ ],
+ [
+  "der Job",
+  "die Jobs",
+  "工作",
+  "名词",
+  "工作学习",
+  "Er sucht einen Job.",
+  "他在找工作。",
+  0
+ ],
+ [
+  "der Jugendliche",
+  "die Jugendlichen",
+  "青少年",
+  "名词",
+  "个人家庭",
+  "Der Jugendliche lernt Deutsch.",
+  "这个青少年学德语。",
+  0
+ ],
+ [
+  "jung",
+  "",
+  "年轻的",
+  "形容词",
+  "形容描述",
+  "Anna ist noch jung.",
+  "安娜还年轻。",
+  1
+ ],
+ [
+  "der Junge",
+  "die Jungen",
+  "男孩",
+  "名词",
+  "个人家庭",
+  "Der Junge spielt Ball.",
+  "男孩在玩球。",
+  0
+ ],
+ [
+  "der Kaffee",
+  "",
+  "咖啡",
+  "名词",
+  "食物饮料",
+  "Morgens trinke ich einen Kaffee.",
+  "我早上喝一杯咖啡。",
+  1
+ ],
+ [
+  "kaputt",
+  "",
+  "坏了的",
+  "形容词",
+  "形容描述",
+  "Mein Handy ist kaputt.",
+  "我的手机坏了。",
+  1
+ ],
+ [
+  "die Karte",
+  "die Karten",
+  "卡；票；菜单",
+  "名词",
+  "购物金钱",
+  "Ich habe eine Karte für den Bus.",
+  "我有一张公交票。",
+  1
+ ],
+ [
+  "die Kartoffel",
+  "die Kartoffeln",
+  "土豆",
+  "名词",
+  "食物饮料",
+  "Ich kaufe Kartoffeln im Supermarkt.",
+  "我在超市买土豆。",
+  0
+ ],
+ [
+  "die Kasse",
+  "die Kassen",
+  "收银台",
+  "名词",
+  "购物金钱",
+  "Die Kasse ist dort.",
+  "收银台在那边。",
+  1
+ ],
+ [
+  "kaufen",
+  "",
+  "买",
+  "动词",
+  "购物金钱",
+  "Ich kaufe im Supermarkt Brot.",
+  "我在超市买面包。",
+  1
+ ],
+ [
+  "kein",
+  "",
+  "没有（一个）",
+  "代词",
+  "语法小词",
+  "Ich habe heute keine Zeit.",
+  "我今天没有时间。",
+  1
+ ],
+ [
+  "kennen",
+  "",
+  "认识；知道",
+  "动词",
+  "日常动词",
+  "Ich kenne den Mann.",
+  "我认识这个男人。",
+  1
+ ],
+ [
+  "kennenlernen",
+  "",
+  "结识",
+  "动词",
+  "个人家庭",
+  "Ich lerne im Deutschkurs neue Leute kennen.",
+  "我在德语课上认识新的人。",
+  0
+ ],
+ [
+  "das Kind",
+  "die Kinder",
+  "孩子",
+  "名词",
+  "个人家庭",
+  "Das Kind ist fünf Jahre alt.",
+  "孩子五岁。",
+  1
+ ],
+ [
+  "der Kindergarten",
+  "die Kindergärten",
+  "幼儿园",
+  "名词",
+  "工作学习",
+  "Mein Kind geht in den Kindergarten.",
+  "我孩子上幼儿园。",
+  0
+ ],
+ [
+  "das Kino",
+  "die Kinos",
+  "电影院",
+  "名词",
+  "休闲娱乐",
+  "Wir gehen ins Kino.",
+  "我们去电影院。",
+  1
+ ],
+ [
+  "der Kiosk",
+  "die Kioske",
+  "小卖部",
+  "名词",
+  "购物金钱",
+  "Ich kaufe Wasser am Kiosk.",
+  "我在小卖部买水。",
+  0
+ ],
+ [
+  "klar",
+  "",
+  "清楚的；当然",
+  "形容词",
+  "形容描述",
+  "Alles klar?",
+  "都清楚吗？",
+  1
+ ],
+ [
+  "die Klasse",
+  "die Klassen",
+  "班级；等级",
+  "名词",
+  "工作学习",
+  "Meine Klasse ist groß.",
+  "我的班级很大。",
+  1
+ ],
+ [
+  "die Kleidung",
+  "",
+  "衣服",
+  "名词",
+  "购物金钱",
+  "Ich trage warme Kleidung.",
+  "我穿暖和的衣服。",
+  0
+ ],
+ [
+  "klein",
+  "",
+  "小的",
+  "形容词",
+  "形容描述",
+  "Der Hund ist klein.",
+  "狗很小。",
+  1
+ ],
+ [
+  "kochen",
+  "",
+  "做饭；煮",
+  "动词",
+  "食物饮料",
+  "Ich bin Koch und koche jeden Tag.",
+  "我是厨师，每天做饭。",
+  1
+ ],
+ [
+  "der Koffer",
+  "die Koffer",
+  "行李箱",
+  "名词",
+  "出行交通",
+  "Mein Koffer ist rot.",
+  "我的行李箱是红色的。",
+  1
+ ],
+ [
+  "der Kollege",
+  "die Kollegen",
+  "同事",
+  "名词",
+  "工作学习",
+  "Mein Kollege ist nett.",
+  "我同事很好。",
+  0
+ ],
+ [
+  "kommen",
+  "",
+  "来",
+  "动词",
+  "日常动词",
+  "Ich komme morgen zum Deutschkurs.",
+  "我明天来上德语课。",
+  1
+ ],
+ [
+  "können",
+  "",
+  "能；会",
+  "动词",
+  "日常动词",
+  "Ich kann ein bisschen Deutsch sprechen.",
+  "我会说一点德语。",
+  1
+ ],
+ [
+  "das Konto",
+  "die Konten",
+  "账户",
+  "名词",
+  "购物金钱",
+  "Ich habe ein Konto.",
+  "我有一个账户。",
+  0
+ ],
+ [
+  "der Kopf",
+  "die Köpfe",
+  "头",
+  "名词",
+  "健康身体",
+  "Mein Kopf tut weh.",
+  "我头疼。",
+  1
+ ],
+ [
+  "kosten",
+  "",
+  "花费；价钱是",
+  "动词",
+  "购物金钱",
+  "Das kostet fünf Euro.",
+  "这个五欧元。",
+  1
+ ],
+ [
+  "krank",
+  "",
+  "生病的",
+  "形容词",
+  "健康身体",
+  "Er ist heute krank.",
+  "他今天生病了。",
+  1
+ ],
+ [
+  "kriegen",
+  "",
+  "得到",
+  "动词",
+  "日常动词",
+  "Ich kriege einen Brief.",
+  "我收到一封信。",
+  0
+ ],
+ [
+  "die Küche",
+  "die Küchen",
+  "厨房",
+  "名词",
+  "住房",
+  "Ich koche gern in der Küche.",
+  "我喜欢在厨房做饭。",
+  1
+ ],
+ [
+  "der Kuchen",
+  "die Kuchen",
+  "蛋糕",
+  "名词",
+  "食物饮料",
+  "Ich backe einen Kuchen.",
+  "我烤一个蛋糕。",
+  0
+ ],
+ [
+  "der Kugelschreiber",
+  "die Kugelschreiber",
+  "圆珠笔",
+  "名词",
+  "工作学习",
+  "Ich brauche einen Kugelschreiber im Deutschkurs.",
+  "我在德语课上需要一支圆珠笔。",
+  0
+ ],
+ [
+  "der Kühlschrank",
+  "die Kühlschränke",
+  "冰箱",
+  "名词",
+  "住房",
+  "Meine Milch ist im Kühlschrank.",
+  "我的牛奶在冰箱里。",
+  0
+ ],
+ [
+  "kulturell",
+  "",
+  "文化的",
+  "形容词",
+  "形容描述",
+  "Das Fest ist kulturell interessant.",
+  "这个节日有文化特色，很有意思。",
+  0
+ ],
+ [
+  "sich kümmern",
+  "",
+  "照顾；关心",
+  "动词",
+  "日常动词",
+  "Die Mutter kümmert sich um das Kind.",
+  "妈妈照顾孩子。",
+  0
+ ],
+ [
+  "der Kunde",
+  "die Kunden",
+  "顾客",
+  "名词",
+  "购物金钱",
+  "Der Kunde wartet hier.",
+  "顾客在这里等。",
+  0
+ ],
+ [
+  "der Kurs",
+  "die Kurse",
+  "课程",
+  "名词",
+  "工作学习",
+  "Mein Deutschkurs beginnt heute.",
+  "我的德语课今天开始。",
+  0
+ ],
+ [
+  "kurz",
+  "",
+  "短的",
+  "形容词",
+  "形容描述",
+  "Der Weg ist kurz.",
+  "路很短。",
+  0
+ ]
+]

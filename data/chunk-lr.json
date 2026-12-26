@@ -1,0 +1,1272 @@
+[
+ [
+  "lachen",
+  "",
+  "笑",
+  "动词",
+  "日常动词",
+  "Ich lache gern.",
+  "我喜欢笑。",
+  1
+ ],
+ [
+  "der Laden",
+  "die Läden",
+  "商店",
+  "名词",
+  "购物金钱",
+  "Der Laden ist heute offen.",
+  "这家商店今天开门。",
+  1
+ ],
+ [
+  "das Land",
+  "die Länder",
+  "国家；乡下",
+  "名词",
+  "出行交通",
+  "China ist ein großes Land.",
+  "中国是一个大国。",
+  0
+ ],
+ [
+  "lang",
+  "",
+  "长的",
+  "形容词",
+  "形容描述",
+  "Der Weg ist lang.",
+  "这条路很长。",
+  1
+ ],
+ [
+  "lange",
+  "",
+  "很久；长时间",
+  "副词",
+  "时间日期",
+  "Ich warte schon lange.",
+  "我已经等了很久。",
+  1
+ ],
+ [
+  "langsam",
+  "",
+  "慢的；慢慢地",
+  "形容词",
+  "形容描述",
+  "Ich spreche langsam Deutsch.",
+  "我慢慢地说德语。",
+  1
+ ],
+ [
+  "laufen",
+  "",
+  "跑；走路",
+  "动词",
+  "日常动词",
+  "Ich laufe in Berlin.",
+  "我在 Berlin 走路。",
+  1
+ ],
+ [
+  "laut",
+  "",
+  "大声的",
+  "形容词",
+  "形容描述",
+  "Die Musik ist zu laut.",
+  "音乐太吵了。",
+  0
+ ],
+ [
+  "leben",
+  "",
+  "生活；活着",
+  "动词",
+  "日常动词",
+  "Ich lebe in Berlin.",
+  "我住在科恩韦斯特海姆。",
+  1
+ ],
+ [
+  "das Leben",
+  "die Leben",
+  "生活；生命",
+  "名词",
+  "其他日常",
+  "Mein Leben in Berlin ist gut.",
+  "我在 Berlin 的生活很好。",
+  0
+ ],
+ [
+  "die Lebensmittel",
+  "die Lebensmittel",
+  "食品",
+  "名词",
+  "食物饮料",
+  "Ich kaufe Lebensmittel im Supermarkt.",
+  "我在超市买食品。",
+  1
+ ],
+ [
+  "ledig",
+  "",
+  "未婚的",
+  "形容词",
+  "个人家庭",
+  "Er ist ledig.",
+  "他未婚。",
+  0
+ ],
+ [
+  "legen",
+  "",
+  "放；摆",
+  "动词",
+  "日常动词",
+  "Ich lege das Handy auf den Tisch.",
+  "我把手机放在桌上。",
+  0
+ ],
+ [
+  "der Lehrer",
+  "die Lehrer",
+  "男老师",
+  "名词",
+  "工作学习",
+  "Der Lehrer ist nett.",
+  "这位男老师很和善。",
+  1
+ ],
+ [
+  "leicht",
+  "",
+  "轻的；容易的",
+  "形容词",
+  "形容描述",
+  "Die Aufgabe ist leicht.",
+  "这道题很容易。",
+  1
+ ],
+ [
+  "leider",
+  "",
+  "可惜；遗憾地",
+  "副词",
+  "语法小词",
+  "Leider habe ich keine Zeit.",
+  "可惜我没有时间。",
+  1
+ ],
+ [
+  "leise",
+  "",
+  "安静的；小声的",
+  "形容词",
+  "形容描述",
+  "Sei bitte leise.",
+  "请安静一点。",
+  0
+ ],
+ [
+  "lernen",
+  "",
+  "学习",
+  "动词",
+  "工作学习",
+  "Ich lerne Deutsch.",
+  "我学习德语。",
+  1
+ ],
+ [
+  "lesen",
+  "",
+  "读；阅读",
+  "动词",
+  "工作学习",
+  "Ich lese deutsche Wörter.",
+  "我读德语单词。",
+  1
+ ],
+ [
+  "letzt-",
+  "",
+  "最后的；上一个的",
+  "形容词",
+  "时间日期",
+  "Letzte Woche habe ich Deutsch gelernt.",
+  "上周我学了德语。",
+  0
+ ],
+ [
+  "die Leute",
+  "die Leute",
+  "人们",
+  "名词",
+  "个人家庭",
+  "Im Deutschkurs sind viele Leute.",
+  "德语课上有很多人。",
+  0
+ ],
+ [
+  "das Licht",
+  "die Lichter",
+  "灯；光",
+  "名词",
+  "住房",
+  "Ich mache das Licht in meinem Zimmer an.",
+  "我打开我房间的灯。",
+  0
+ ],
+ [
+  "lieb-",
+  "",
+  "亲爱的",
+  "形容词",
+  "个人家庭",
+  "Liebe Anna, wie geht es dir?",
+  "亲爱的安娜，你好吗？",
+  0
+ ],
+ [
+  "lieben",
+  "",
+  "爱；喜欢",
+  "动词",
+  "日常动词",
+  "Ich liebe meine Familie.",
+  "我爱我的家人。",
+  1
+ ],
+ [
+  "lieber",
+  "",
+  "更喜欢；宁愿",
+  "副词",
+  "语法小词",
+  "Ich trinke lieber Tee.",
+  "我更喜欢喝茶。",
+  0
+ ],
+ [
+  "Lieblings-",
+  "",
+  "最喜欢的（前缀）",
+  "形容词",
+  "休闲娱乐",
+  "Pizza ist mein Lieblingsessen.",
+  "披萨是我最喜欢的食物。",
+  0
+ ],
+ [
+  "das Lied",
+  "die Lieder",
+  "歌曲",
+  "名词",
+  "休闲娱乐",
+  "Ich lerne Deutsch mit einem Lied.",
+  "我用一首歌学德语。",
+  0
+ ],
+ [
+  "liegen",
+  "",
+  "躺；位于",
+  "动词",
+  "日常动词",
+  "Ich liege am Abend im Bett.",
+  "我晚上躺在床上。",
+  0
+ ],
+ [
+  "links",
+  "",
+  "左边；向左",
+  "副词",
+  "出行交通",
+  "Der Bahnhof ist links.",
+  "火车站在左边。",
+  1
+ ],
+ [
+  "der Lkw",
+  "die Lkws",
+  "卡车",
+  "名词",
+  "出行交通",
+  "Der Lkw ist sehr groß.",
+  "这辆卡车很大。",
+  0
+ ],
+ [
+  "das Lokal",
+  "die Lokale",
+  "小餐馆；酒馆",
+  "名词",
+  "食物饮料",
+  "Ich esse in einem kleinen Lokal.",
+  "我在一家小餐馆吃饭。",
+  0
+ ],
+ [
+  "die Lösung",
+  "die Lösungen",
+  "答案；解决办法",
+  "名词",
+  "工作学习",
+  "Ich kenne die Lösung nicht.",
+  "我不知道答案。",
+  0
+ ],
+ [
+  "lustig",
+  "",
+  "有趣的；好笑的",
+  "形容词",
+  "形容描述",
+  "Der Deutschkurs ist lustig.",
+  "德语课很有趣。",
+  0
+ ],
+ [
+  "machen",
+  "",
+  "做；干",
+  "动词",
+  "日常动词",
+  "Ich mache einen Deutschkurs.",
+  "我在上一个德语课程。",
+  1
+ ],
+ [
+  "das Mädchen",
+  "die Mädchen",
+  "女孩",
+  "名词",
+  "个人家庭",
+  "Das Mädchen ist zehn Jahre alt.",
+  "这个女孩十岁。",
+  0
+ ],
+ [
+  "man",
+  "",
+  "人们（泛指）",
+  "代词",
+  "语法小词",
+  "Hier darf man parken.",
+  "这里可以停车。",
+  1
+ ],
+ [
+  "der Mann",
+  "die Männer",
+  "男人；丈夫",
+  "名词",
+  "个人家庭",
+  "Der Mann arbeitet heute.",
+  "这个男人今天上班。",
+  1
+ ],
+ [
+  "männlich",
+  "",
+  "男性的",
+  "形容词",
+  "个人家庭",
+  "Bitte kreuzen Sie männlich an.",
+  "请勾选男性。",
+  0
+ ],
+ [
+  "die Maschine",
+  "die Maschinen",
+  "机器",
+  "名词",
+  "办事服务",
+  "Die Maschine ist kaputt.",
+  "这台机器坏了。",
+  0
+ ],
+ [
+  "das Meer",
+  "die Meere",
+  "大海",
+  "名词",
+  "天气自然",
+  "Ich schwimme gern im Meer.",
+  "我喜欢在大海里游泳。",
+  0
+ ],
+ [
+  "mehr",
+  "",
+  "更多",
+  "副词",
+  "语法小词",
+  "Ich möchte mehr Deutsch lernen.",
+  "我想学更多德语。",
+  1
+ ],
+ [
+  "mein",
+  "",
+  "我的",
+  "代词",
+  "语法小词",
+  "Mein Name ist Tom.",
+  "我的名字是Jack。",
+  1
+ ],
+ [
+  "meist-",
+  "",
+  "大多数的",
+  "形容词",
+  "语法小词",
+  "Ich kenne die meisten Wörter nicht.",
+  "我不认识大多数单词。",
+  0
+ ],
+ [
+  "der Mensch",
+  "die Menschen",
+  "人",
+  "名词",
+  "个人家庭",
+  "Jeder Mensch ist anders.",
+  "每个人都不一样。",
+  1
+ ],
+ [
+  "mieten",
+  "",
+  "租",
+  "动词",
+  "住房",
+  "Wir mieten eine Wohnung.",
+  "我们租一套公寓。",
+  0
+ ],
+ [
+  "die Miete",
+  "die Mieten",
+  "房租",
+  "名词",
+  "住房",
+  "Die Miete ist hoch.",
+  "房租很高。",
+  1
+ ],
+ [
+  "die Milch",
+  "",
+  "牛奶",
+  "名词",
+  "食物饮料",
+  "Ich trinke gern Milch.",
+  "我喜欢喝牛奶。",
+  1
+ ],
+ [
+  "mit",
+  "",
+  "和；用；带",
+  "介词",
+  "语法小词",
+  "Ich fahre mit dem Bus.",
+  "我坐公交车。",
+  1
+ ],
+ [
+  "mitbringen",
+  "",
+  "带来",
+  "动词",
+  "日常动词",
+  "Ich bringe mein Buch zum Deutschkurs mit.",
+  "我把我的书带到德语课上。",
+  1
+ ],
+ [
+  "mitkommen",
+  "",
+  "一起来",
+  "动词",
+  "日常动词",
+  "Ich komme morgen mit.",
+  "我明天一起来。",
+  1
+ ],
+ [
+  "mitmachen",
+  "",
+  "参加；一起做",
+  "动词",
+  "休闲娱乐",
+  "Ich mache im Deutschkurs mit.",
+  "我在德语课上一起参与。",
+  0
+ ],
+ [
+  "mitnehmen",
+  "",
+  "带走；带上",
+  "动词",
+  "日常动词",
+  "Ich nehme mein Handy mit.",
+  "我带上我的手机。",
+  1
+ ],
+ [
+  "die Mitte",
+  "die Mitten",
+  "中间",
+  "名词",
+  "其他日常",
+  "Das Haus steht in der Mitte.",
+  "房子在中间。",
+  0
+ ],
+ [
+  "die Möbel",
+  "die Möbel",
+  "家具",
+  "名词",
+  "住房",
+  "Die Möbel sind alt.",
+  "这些家具很旧。",
+  0
+ ],
+ [
+  "möchten",
+  "",
+  "想要（礼貌）",
+  "动词",
+  "日常动词",
+  "Ich möchte einen Kaffee.",
+  "我想要一杯咖啡。",
+  1
+ ],
+ [
+  "mögen",
+  "",
+  "喜欢",
+  "动词",
+  "日常动词",
+  "Ich mag Reis und Gemüse.",
+  "我喜欢米饭和蔬菜。",
+  1
+ ],
+ [
+  "möglich",
+  "",
+  "可能的",
+  "形容词",
+  "形容描述",
+  "Ist das morgen möglich?",
+  "明天可以吗？",
+  0
+ ],
+ [
+  "der Moment",
+  "die Momente",
+  "时刻；一会儿",
+  "名词",
+  "时间日期",
+  "Ich warte einen Moment.",
+  "我等一会儿。",
+  0
+ ],
+ [
+  "morgen",
+  "",
+  "明天",
+  "副词",
+  "时间日期",
+  "Morgen lerne ich Deutsch.",
+  "我明天学德语。",
+  1
+ ],
+ [
+  "müde",
+  "",
+  "累的",
+  "形容词",
+  "健康身体",
+  "Nach dem Kurs bin ich müde.",
+  "上完课我累了。",
+  1
+ ],
+ [
+  "der Mund",
+  "die Münder",
+  "嘴",
+  "名词",
+  "健康身体",
+  "Mein Mund ist trocken.",
+  "我的嘴很干。",
+  0
+ ],
+ [
+  "müssen",
+  "",
+  "必须",
+  "动词",
+  "日常动词",
+  "Ich muss heute Deutsch lernen.",
+  "我今天必须学德语。",
+  1
+ ],
+ [
+  "die Mutter",
+  "die Mütter",
+  "妈妈",
+  "名词",
+  "个人家庭",
+  "Meine Mutter kocht gut.",
+  "我妈妈做饭做得好。",
+  1
+ ],
+ [
+  "nach",
+  "",
+  "去；往；在……之后",
+  "介词",
+  "语法小词",
+  "Ich fahre nach Berlin.",
+  "我去 Berlin。",
+  1
+ ],
+ [
+  "nächst-",
+  "",
+  "下一个的",
+  "形容词",
+  "时间日期",
+  "Nächste Woche lerne ich wieder Deutsch.",
+  "下周我继续学德语。",
+  0
+ ],
+ [
+  "der Name",
+  "die Namen",
+  "名字",
+  "名词",
+  "个人家庭",
+  "Mein Name ist Tom.",
+  "我的名字是 Tom。",
+  1
+ ],
+ [
+  "nehmen",
+  "",
+  "拿；乘坐",
+  "动词",
+  "日常动词",
+  "Ich nehme den Bus.",
+  "我坐公交车。",
+  1
+ ],
+ [
+  "nein",
+  "",
+  "不；不是",
+  "副词",
+  "语法小词",
+  "Nein, danke.",
+  "不，谢谢。",
+  1
+ ],
+ [
+  "neu",
+  "",
+  "新的",
+  "形容词",
+  "形容描述",
+  "Ich lerne jeden Tag neue Wörter.",
+  "我每天学新单词。",
+  1
+ ],
+ [
+  "nicht",
+  "",
+  "不；没有",
+  "副词",
+  "语法小词",
+  "Ich verstehe das nicht.",
+  "我不理解这个。",
+  1
+ ],
+ [
+  "nichts",
+  "",
+  "什么都没有",
+  "代词",
+  "语法小词",
+  "Ich brauche nichts.",
+  "我什么都不需要。",
+  0
+ ],
+ [
+  "nie",
+  "",
+  "从不",
+  "副词",
+  "时间日期",
+  "Er ist nie zu spät.",
+  "他从不迟到。",
+  0
+ ],
+ [
+  "noch",
+  "",
+  "还；仍然",
+  "副词",
+  "语法小词",
+  "Ich lerne noch Deutsch.",
+  "我还在学德语。",
+  1
+ ],
+ [
+  "normal",
+  "",
+  "正常的",
+  "形容词",
+  "形容描述",
+  "Alles ist normal.",
+  "一切正常。",
+  0
+ ],
+ [
+  "die Nummer",
+  "die Nummern",
+  "号码",
+  "名词",
+  "办事服务",
+  "Wie ist deine Nummer?",
+  "你的号码是多少？",
+  1
+ ],
+ [
+  "nur",
+  "",
+  "只；仅仅",
+  "副词",
+  "语法小词",
+  "Ich spreche nur ein bisschen Deutsch.",
+  "我只会说一点德语。",
+  1
+ ],
+ [
+  "oben",
+  "",
+  "上面；在楼上",
+  "副词",
+  "住房",
+  "Die Küche ist oben.",
+  "厨房在楼上。",
+  0
+ ],
+ [
+  "das Obst",
+  "",
+  "水果",
+  "名词",
+  "食物饮料",
+  "Ich esse gern Obst.",
+  "我喜欢吃水果。",
+  1
+ ],
+ [
+  "oder",
+  "",
+  "或者",
+  "连词",
+  "语法小词",
+  "Tee oder Kaffee?",
+  "茶还是咖啡？",
+  1
+ ],
+ [
+  "öffnen",
+  "",
+  "打开",
+  "动词",
+  "日常动词",
+  "Ich öffne das Fenster in meinem Zimmer.",
+  "我打开我房间的窗户。",
+  1
+ ],
+ [
+  "geöffnet",
+  "",
+  "开门的；营业的",
+  "形容词",
+  "购物金钱",
+  "Der Laden ist bis acht geöffnet.",
+  "商店营业到八点。",
+  0
+ ],
+ [
+  "oft",
+  "",
+  "经常",
+  "副词",
+  "时间日期",
+  "Ich fahre oft mit dem Bus.",
+  "我经常坐公交车。",
+  1
+ ],
+ [
+  "ohne",
+  "",
+  "没有；不带",
+  "介词",
+  "语法小词",
+  "Ich trinke Kaffee ohne Zucker.",
+  "我喝咖啡不加糖。",
+  1
+ ],
+ [
+  "das Öl",
+  "die Öle",
+  "油",
+  "名词",
+  "食物饮料",
+  "Als Koch koche ich mit Öl.",
+  "作为厨师，我用油做饭。",
+  0
+ ],
+ [
+  "die Oma",
+  "die Omas",
+  "奶奶；姥姥",
+  "名词",
+  "个人家庭",
+  "Meine Oma wohnt hier.",
+  "我奶奶住在这里。",
+  0
+ ],
+ [
+  "der Opa",
+  "die Opas",
+  "爷爷；姥爷",
+  "名词",
+  "个人家庭",
+  "Mein Opa ist nett.",
+  "我爷爷很和善。",
+  0
+ ],
+ [
+  "die Ordnung",
+  "die Ordnungen",
+  "秩序；整齐",
+  "名词",
+  "办事服务",
+  "Mein Zimmer ist in Ordnung.",
+  "我的房间很整齐。",
+  0
+ ],
+ [
+  "der Ort",
+  "die Orte",
+  "地方；小镇",
+  "名词",
+  "出行交通",
+  "Der Ort ist klein.",
+  "这个地方很小。",
+  0
+ ],
+ [
+  "das Papier",
+  "die Papiere",
+  "纸",
+  "名词",
+  "工作学习",
+  "Ich brauche Papier für den Deutschkurs.",
+  "我上德语课需要纸。",
+  0
+ ],
+ [
+  "die Papiere",
+  "die Papiere",
+  "证件；文件",
+  "名词",
+  "办事服务",
+  "Meine Papiere sind im Rucksack.",
+  "我的证件在背包里。",
+  1
+ ],
+ [
+  "der Partner",
+  "die Partner",
+  "男伴侣；伙伴",
+  "名词",
+  "个人家庭",
+  "Er ist mein Partner.",
+  "他是我的伴侣。",
+  0
+ ],
+ [
+  "die Partnerin",
+  "die Partnerinnen",
+  "女伴侣；伙伴",
+  "名词",
+  "个人家庭",
+  "Sie ist meine Partnerin.",
+  "她是我的伴侣。",
+  0
+ ],
+ [
+  "die Party",
+  "die Partys",
+  "聚会；派对",
+  "名词",
+  "休闲娱乐",
+  "Die Party beginnt um sieben.",
+  "聚会七点开始。",
+  0
+ ],
+ [
+  "der Pass",
+  "die Pässe",
+  "护照",
+  "名词",
+  "办事服务",
+  "Mein Pass ist neu.",
+  "我的护照是新的。",
+  1
+ ],
+ [
+  "die Pause",
+  "die Pausen",
+  "休息；课间",
+  "名词",
+  "工作学习",
+  "Im Deutschkurs mache ich eine Pause.",
+  "德语课上我休息一下。",
+  0
+ ],
+ [
+  "der Plan",
+  "die Pläne",
+  "计划；地图",
+  "名词",
+  "办事服务",
+  "Ich habe einen Plan.",
+  "我有一个计划。",
+  0
+ ],
+ [
+  "der Platz",
+  "die Plätze",
+  "座位；广场；位置",
+  "名词",
+  "出行交通",
+  "Mein Platz im Deutschkurs ist hier.",
+  "我在德语课上的座位在这里。",
+  1
+ ],
+ [
+  "die Polizei",
+  "",
+  "警察；警方",
+  "名词",
+  "办事服务",
+  "Die Polizei hilft uns.",
+  "警察帮助我们。",
+  0
+ ],
+ [
+  "die Pommes frites",
+  "die Pommes frites",
+  "炸薯条",
+  "名词",
+  "食物饮料",
+  "Ich esse Pommes frites.",
+  "我吃炸薯条。",
+  0
+ ],
+ [
+  "die Post",
+  "",
+  "邮局；邮件",
+  "名词",
+  "办事服务",
+  "Ich gehe zur Post.",
+  "我去邮局。",
+  1
+ ],
+ [
+  "die Postleitzahl",
+  "die Postleitzahlen",
+  "邮政编码",
+  "名词",
+  "办事服务",
+  "Meine Postleitzahl ist 70806.",
+  "我的邮编是70806。",
+  0
+ ],
+ [
+  "das Praktikum",
+  "die Praktika",
+  "实习",
+  "名词",
+  "工作学习",
+  "Anna macht ein Praktikum.",
+  "安娜在实习。",
+  0
+ ],
+ [
+  "die Praxis",
+  "die Praxen",
+  "诊所；实践",
+  "名词",
+  "健康身体",
+  "Die Praxis öffnet um acht.",
+  "诊所八点开门。",
+  0
+ ],
+ [
+  "der Preis",
+  "die Preise",
+  "价格",
+  "名词",
+  "购物金钱",
+  "Der Preis ist gut.",
+  "价格很好。",
+  1
+ ],
+ [
+  "das Problem",
+  "die Probleme",
+  "问题",
+  "名词",
+  "办事服务",
+  "Ich habe ein Problem mit der Hausaufgabe.",
+  "我在家庭作业上有一个问题。",
+  1
+ ],
+ [
+  "der Prospekt",
+  "die Prospekte",
+  "宣传册",
+  "名词",
+  "办事服务",
+  "Ich lese den Prospekt.",
+  "我看宣传册。",
+  0
+ ],
+ [
+  "die Prüfung",
+  "die Prüfungen",
+  "考试",
+  "名词",
+  "工作学习",
+  "Die Prüfung ist morgen.",
+  "考试在明天。",
+  1
+ ],
+ [
+  "pünktlich",
+  "",
+  "准时的",
+  "形容词",
+  "时间日期",
+  "Ich bin pünktlich im Deutschkurs.",
+  "我上德语课很准时。",
+  1
+ ],
+ [
+  "Rad fahren",
+  "",
+  "骑自行车",
+  "短语",
+  "出行交通",
+  "Ich fahre gern Rad.",
+  "我喜欢骑自行车。",
+  1
+ ],
+ [
+  "rauchen",
+  "",
+  "抽烟",
+  "动词",
+  "健康身体",
+  "Hier darf man nicht rauchen.",
+  "这里不许抽烟。",
+  0
+ ],
+ [
+  "der Raum",
+  "die Räume",
+  "房间；空间",
+  "名词",
+  "住房",
+  "Der Raum ist groß.",
+  "这个房间很大。",
+  1
+ ],
+ [
+  "die Rechnung",
+  "die Rechnungen",
+  "账单",
+  "名词",
+  "购物金钱",
+  "Die Rechnung, bitte!",
+  "请结账！",
+  1
+ ],
+ [
+  "rechts",
+  "",
+  "右边；向右",
+  "副词",
+  "出行交通",
+  "Gehen Sie nach rechts.",
+  "请向右走。",
+  1
+ ],
+ [
+  "regnen",
+  "",
+  "下雨",
+  "动词",
+  "天气自然",
+  "Es regnet heute.",
+  "今天下雨。",
+  0
+ ],
+ [
+  "der Regen",
+  "",
+  "雨",
+  "名词",
+  "天气自然",
+  "Ich fahre bei Regen mit dem Bus.",
+  "下雨时我坐公交车。",
+  1
+ ],
+ [
+  "der Reis",
+  "",
+  "米饭；大米",
+  "名词",
+  "食物饮料",
+  "Ich koche Reis mit Gemüse.",
+  "我做米饭配蔬菜。",
+  0
+ ],
+ [
+  "reisen",
+  "",
+  "旅行",
+  "动词",
+  "出行交通",
+  "Wir reisen im Sommer.",
+  "我们夏天旅行。",
+  1
+ ],
+ [
+  "die Reise",
+  "die Reisen",
+  "旅行",
+  "名词",
+  "出行交通",
+  "Die Reise war schön.",
+  "这次旅行很美好。",
+  1
+ ],
+ [
+  "das Reisebüro",
+  "die Reisebüros",
+  "旅行社",
+  "名词",
+  "出行交通",
+  "Das Reisebüro ist offen.",
+  "旅行社开门了。",
+  0
+ ],
+ [
+  "der Reiseführer",
+  "die Reiseführer",
+  "旅行指南；导游",
+  "名词",
+  "出行交通",
+  "Der Reiseführer ist neu.",
+  "这本旅行指南是新的。",
+  0
+ ],
+ [
+  "reparieren",
+  "",
+  "修理",
+  "动词",
+  "办事服务",
+  "Er repariert das Fahrrad.",
+  "他修自行车。",
+  0
+ ],
+ [
+  "die Reparatur",
+  "die Reparaturen",
+  "修理",
+  "名词",
+  "办事服务",
+  "Die Reparatur kostet viel.",
+  "修理费用很高。",
+  0
+ ],
+ [
+  "das Restaurant",
+  "die Restaurants",
+  "餐馆",
+  "名词",
+  "食物饮料",
+  "Ich esse manchmal im Restaurant.",
+  "我有时在餐馆吃饭。",
+  1
+ ],
+ [
+  "die Rezeption",
+  "die Rezeptionen",
+  "前台；接待处",
+  "名词",
+  "办事服务",
+  "Die Rezeption ist links.",
+  "前台在左边。",
+  0
+ ],
+ [
+  "richtig",
+  "",
+  "正确的；对的",
+  "形容词",
+  "形容描述",
+  "Deine Antwort ist richtig.",
+  "你的回答是对的。",
+  1
+ ],
+ [
+  "riechen",
+  "",
+  "闻；有气味",
+  "动词",
+  "健康身体",
+  "Das Essen riecht gut.",
+  "这饭闻起来很香。",
+  0
+ ],
+ [
+  "ruhig",
+  "",
+  "安静的；平静的",
+  "形容词",
+  "形容描述",
+  "Mein Zimmer ist ruhig.",
+  "我的房间很安静。",
+  0
+ ]
+]

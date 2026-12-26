@@ -1,0 +1,1182 @@
+[
+ [
+  "ab",
+  "",
+  "从……起；离开",
+  "介词",
+  "语法小词",
+  "Ab Montag lerne ich Deutsch.",
+  "从周一开始我学德语。",
+  1
+ ],
+ [
+  "aber",
+  "",
+  "但是",
+  "连词",
+  "语法小词",
+  "Ich bin müde, aber ich lerne.",
+  "我累了，但我学习。",
+  1
+ ],
+ [
+  "abfahren",
+  "",
+  "出发；开走",
+  "动词",
+  "出行交通",
+  "Mein Bus fährt bald ab.",
+  "我的公交车很快出发。",
+  1
+ ],
+ [
+  "die Abfahrt",
+  "die Abfahrten",
+  "出发",
+  "名词",
+  "出行交通",
+  "Die Abfahrt ist um neun Uhr.",
+  "出发时间是九点。",
+  0
+ ],
+ [
+  "abgeben",
+  "",
+  "交出；递交",
+  "动词",
+  "办事服务",
+  "Ich gebe die Hausaufgabe ab.",
+  "我交家庭作业。",
+  0
+ ],
+ [
+  "abholen",
+  "",
+  "接；取",
+  "动词",
+  "日常动词",
+  "Ich hole dich am Bahnhof ab.",
+  "我在火车站接你。",
+  1
+ ],
+ [
+  "Achtung",
+  "",
+  "注意；小心",
+  "名词",
+  "其他日常",
+  "Achtung, das Auto kommt!",
+  "小心，汽车来了！",
+  1
+ ],
+ [
+  "die Adresse",
+  "die Adressen",
+  "地址",
+  "名词",
+  "个人家庭",
+  "Meine Adresse ist in Berlin.",
+  "我的地址在 Berlin。",
+  1
+ ],
+ [
+  "all-",
+  "",
+  "所有的；全部",
+  "代词",
+  "语法小词",
+  "Alle Kinder spielen hier.",
+  "所有孩子都在这里玩。",
+  0
+ ],
+ [
+  "allein",
+  "",
+  "独自一人",
+  "副词",
+  "个人家庭",
+  "Ich wohne allein.",
+  "我一个人住。",
+  1
+ ],
+ [
+  "also",
+  "",
+  "所以；那么",
+  "副词",
+  "语法小词",
+  "Es regnet, also bleibe ich zu Hause.",
+  "下雨了，所以我待在家。",
+  1
+ ],
+ [
+  "alt",
+  "",
+  "老的；旧的；……岁",
+  "形容词",
+  "形容描述",
+  "Ich bin 30 Jahre alt.",
+  "我30岁。",
+  1
+ ],
+ [
+  "das Alter",
+  "",
+  "年龄",
+  "名词",
+  "个人家庭",
+  "Mein Alter ist 30 Jahre.",
+  "我的年龄是30岁。",
+  0
+ ],
+ [
+  "an",
+  "",
+  "在……旁；在（时间）",
+  "介词",
+  "语法小词",
+  "Wir treffen uns am Montag.",
+  "我们周一见面。",
+  1
+ ],
+ [
+  "anbieten",
+  "",
+  "提供",
+  "动词",
+  "日常动词",
+  "Ich biete dir einen Tee an.",
+  "我请你喝一杯茶。",
+  0
+ ],
+ [
+  "das Angebot",
+  "die Angebote",
+  "优惠；报价",
+  "名词",
+  "购物金钱",
+  "Das Angebot ist gut.",
+  "这个优惠很好。",
+  0
+ ],
+ [
+  "ander-",
+  "",
+  "其他的；别的",
+  "代词",
+  "语法小词",
+  "Ich möchte das andere Buch.",
+  "我想要另外那本书。",
+  1
+ ],
+ [
+  "anfangen",
+  "",
+  "开始",
+  "动词",
+  "日常动词",
+  "Mein Deutschkurs fängt heute an.",
+  "我的德语课今天开始。",
+  1
+ ],
+ [
+  "der Anfang",
+  "die Anfänge",
+  "开始；开头",
+  "名词",
+  "时间日期",
+  "Am Anfang ist Deutsch schwer für mich.",
+  "刚开始德语对我来说很难。",
+  0
+ ],
+ [
+  "anklicken",
+  "",
+  "点击",
+  "动词",
+  "工作学习",
+  "Bitte klicken Sie das Bild an.",
+  "请点击这张图片。",
+  0
+ ],
+ [
+  "ankommen",
+  "",
+  "到达",
+  "动词",
+  "出行交通",
+  "Ich komme mit dem Bus in Berlin an.",
+  "我坐公交车到达科恩韦斯特海姆。",
+  1
+ ],
+ [
+  "ankreuzen",
+  "",
+  "打勾；勾选",
+  "动词",
+  "办事服务",
+  "Bitte kreuzen Sie das an.",
+  "请勾选这个。",
+  0
+ ],
+ [
+  "anmachen",
+  "",
+  "打开（灯/电器）",
+  "动词",
+  "住房",
+  "Mach bitte das Licht an.",
+  "请把灯打开。",
+  0
+ ],
+ [
+  "(sich) anmelden",
+  "",
+  "报名；登记",
+  "动词",
+  "办事服务",
+  "Ich melde mich für den Kurs an.",
+  "我报名这个课程。",
+  1
+ ],
+ [
+  "die Anmeldung",
+  "die Anmeldungen",
+  "报名；登记",
+  "名词",
+  "办事服务",
+  "Meine Anmeldung für den Deutschkurs ist fertig.",
+  "我的德语课程报名已完成。",
+  0
+ ],
+ [
+  "anrufen",
+  "",
+  "打电话给",
+  "动词",
+  "办事服务",
+  "Ich rufe dich morgen an.",
+  "我明天给你打电话。",
+  1
+ ],
+ [
+  "der Anruf",
+  "die Anrufe",
+  "来电；电话",
+  "名词",
+  "办事服务",
+  "Ich bekomme einen Anruf.",
+  "我接到一个电话。",
+  0
+ ],
+ [
+  "antworten",
+  "",
+  "回答",
+  "动词",
+  "日常动词",
+  "Ich antworte auf Deutsch.",
+  "我用德语回答。",
+  1
+ ],
+ [
+  "die Antwort",
+  "die Antworten",
+  "回答；答案",
+  "名词",
+  "工作学习",
+  "Meine Antwort im Deutschkurs ist richtig.",
+  "我在德语课上的回答是对的。",
+  0
+ ],
+ [
+  "(sich) anziehen",
+  "",
+  "穿衣",
+  "动词",
+  "日常动词",
+  "Ich ziehe mich schnell an.",
+  "我快速穿好衣服。",
+  0
+ ],
+ [
+  "das Apartment",
+  "die Apartments",
+  "公寓",
+  "名词",
+  "住房",
+  "Das Apartment ist klein.",
+  "这套公寓很小。",
+  0
+ ],
+ [
+  "der Apfel",
+  "die Äpfel",
+  "苹果",
+  "名词",
+  "食物饮料",
+  "Ich esse gern einen Apfel.",
+  "我喜欢吃苹果。",
+  1
+ ],
+ [
+  "arbeiten",
+  "",
+  "工作",
+  "动词",
+  "工作学习",
+  "Ich arbeite als Koch.",
+  "我做厨师工作。",
+  1
+ ],
+ [
+  "die Arbeit",
+  "die Arbeiten",
+  "工作",
+  "名词",
+  "工作学习",
+  "Ich bin Koch, das ist meine Arbeit.",
+  "我是厨师，这是我的工作。",
+  1
+ ],
+ [
+  "arbeitslos",
+  "",
+  "失业的",
+  "形容词",
+  "工作学习",
+  "Er ist seit Mai arbeitslos.",
+  "他从五月起失业。",
+  0
+ ],
+ [
+  "der Arbeitsplatz",
+  "die Arbeitsplätze",
+  "工作岗位；工位",
+  "名词",
+  "工作学习",
+  "Mein Arbeitsplatz ist in Stuttgart.",
+  "我的工作地点在斯图加特。",
+  0
+ ],
+ [
+  "der Arm",
+  "die Arme",
+  "手臂",
+  "名词",
+  "健康身体",
+  "Meine Arme sind müde.",
+  "我的胳膊累了。",
+  0
+ ],
+ [
+  "der Arzt",
+  "die Ärzte",
+  "医生",
+  "名词",
+  "健康身体",
+  "Ich gehe zum Arzt.",
+  "我去看医生。",
+  1
+ ],
+ [
+  "auch",
+  "",
+  "也",
+  "副词",
+  "语法小词",
+  "Ich lerne auch Deutsch.",
+  "我也学德语。",
+  1
+ ],
+ [
+  "auf",
+  "",
+  "在……上面；到……上",
+  "介词",
+  "语法小词",
+  "Mein Handy liegt auf dem Tisch.",
+  "我的手机在桌子上。",
+  1
+ ],
+ [
+  "die Aufgabe",
+  "die Aufgaben",
+  "任务；作业",
+  "名词",
+  "工作学习",
+  "Ich mache heute meine Aufgabe für den Deutschkurs.",
+  "我今天做德语课的作业。",
+  0
+ ],
+ [
+  "aufhören",
+  "",
+  "停止；结束",
+  "动词",
+  "日常动词",
+  "Der Regen hört auf.",
+  "雨停了。",
+  1
+ ],
+ [
+  "aufstehen",
+  "",
+  "起床；站起来",
+  "动词",
+  "日常动词",
+  "Ich stehe um sieben Uhr auf.",
+  "我七点起床。",
+  1
+ ],
+ [
+  "der Aufzug",
+  "die Aufzüge",
+  "电梯",
+  "名词",
+  "住房",
+  "Ich fahre mit dem Aufzug.",
+  "我乘电梯。",
+  0
+ ],
+ [
+  "das Auge",
+  "die Augen",
+  "眼睛",
+  "名词",
+  "健康身体",
+  "Meine Augen sind müde.",
+  "我的眼睛累了。",
+  1
+ ],
+ [
+  "aus",
+  "",
+  "从……来；出自",
+  "介词",
+  "语法小词",
+  "Ich komme aus China.",
+  "我来自中国。",
+  1
+ ],
+ [
+  "der Ausflug",
+  "die Ausflüge",
+  "短途旅行；郊游",
+  "名词",
+  "休闲娱乐",
+  "Am Sonntag machen wir einen Ausflug.",
+  "周日我们去郊游。",
+  0
+ ],
+ [
+  "ausfüllen",
+  "",
+  "填写",
+  "动词",
+  "办事服务",
+  "Bitte füllen Sie das Formular aus.",
+  "请填写这份表格。",
+  1
+ ],
+ [
+  "der Ausgang",
+  "die Ausgänge",
+  "出口",
+  "名词",
+  "出行交通",
+  "Der Ausgang ist links.",
+  "出口在左边。",
+  1
+ ],
+ [
+  "die Auskunft",
+  "die Auskünfte",
+  "信息；咨询",
+  "名词",
+  "办事服务",
+  "Ich brauche eine Auskunft über den Bus.",
+  "我需要一条关于公交车的信息。",
+  0
+ ],
+ [
+  "das Ausland",
+  "",
+  "外国",
+  "名词",
+  "出行交通",
+  "Er lebt im Ausland.",
+  "他住在国外。",
+  0
+ ],
+ [
+  "der Ausländer",
+  "die Ausländer",
+  "外国人",
+  "名词",
+  "个人家庭",
+  "Ich bin Ausländer und wohne in Deutschland.",
+  "我是外国人，住在德国。",
+  0
+ ],
+ [
+  "ausmachen",
+  "",
+  "关掉（灯/电器）",
+  "动词",
+  "住房",
+  "Ich mache abends das Licht aus.",
+  "晚上我关灯。",
+  1
+ ],
+ [
+  "aussehen",
+  "",
+  "看起来",
+  "动词",
+  "形容描述",
+  "Heute sehe ich müde aus.",
+  "我今天看起来很累。",
+  1
+ ],
+ [
+  "aussteigen",
+  "",
+  "下车",
+  "动词",
+  "出行交通",
+  "Ich steige in Berlin aus.",
+  "我在 Berlin 下车。",
+  1
+ ],
+ [
+  "der Ausweis",
+  "die Ausweise",
+  "证件；身份证",
+  "名词",
+  "办事服务",
+  "Mein Ausweis ist in der Tasche.",
+  "我的证件在包里。",
+  1
+ ],
+ [
+  "(sich) ausziehen",
+  "",
+  "脱衣",
+  "动词",
+  "日常动词",
+  "Ich ziehe die Jacke aus.",
+  "我脱掉外套。",
+  0
+ ],
+ [
+  "das Auto",
+  "die Autos",
+  "汽车",
+  "名词",
+  "出行交通",
+  "Das Auto ist neu.",
+  "这辆车是新的。",
+  1
+ ],
+ [
+  "die Autobahn",
+  "die Autobahnen",
+  "高速公路",
+  "名词",
+  "出行交通",
+  "Die Autobahn ist voll.",
+  "高速公路很堵。",
+  0
+ ],
+ [
+  "das Baby",
+  "die Babys",
+  "婴儿",
+  "名词",
+  "个人家庭",
+  "Das Baby schläft.",
+  "婴儿在睡觉。",
+  0
+ ],
+ [
+  "die Bäckerei",
+  "die Bäckereien",
+  "面包房",
+  "名词",
+  "食物饮料",
+  "Ich kaufe Brötchen in der Bäckerei.",
+  "我在面包房买小面包。",
+  1
+ ],
+ [
+  "das Bad",
+  "die Bäder",
+  "浴室；洗澡",
+  "名词",
+  "住房",
+  "Das Bad ist klein.",
+  "浴室很小。",
+  1
+ ],
+ [
+  "baden",
+  "",
+  "洗澡；游泳",
+  "动词",
+  "日常动词",
+  "Ich bade am Abend.",
+  "我晚上洗澡。",
+  0
+ ],
+ [
+  "die Bahn",
+  "die Bahnen",
+  "铁路；火车",
+  "名词",
+  "出行交通",
+  "Ich fahre mit der Bahn.",
+  "我坐火车去。",
+  1
+ ],
+ [
+  "der Bahnhof",
+  "die Bahnhöfe",
+  "火车站",
+  "名词",
+  "出行交通",
+  "Der Bahnhof ist groß.",
+  "火车站很大。",
+  1
+ ],
+ [
+  "der Bahnsteig",
+  "die Bahnsteige",
+  "站台",
+  "名词",
+  "出行交通",
+  "Der Zug ist auf Bahnsteig drei.",
+  "火车在三号站台。",
+  0
+ ],
+ [
+  "bald",
+  "",
+  "很快；不久",
+  "副词",
+  "时间日期",
+  "Ich komme bald nach Hause.",
+  "我很快回家。",
+  1
+ ],
+ [
+  "die Banane",
+  "die Bananen",
+  "香蕉",
+  "名词",
+  "食物饮料",
+  "Ich esse eine Banane.",
+  "我吃一根香蕉。",
+  0
+ ],
+ [
+  "die Bank",
+  "die Banken",
+  "银行；长椅",
+  "名词",
+  "购物金钱",
+  "Die Bank öffnet um neun Uhr.",
+  "银行九点开门。",
+  1
+ ],
+ [
+  "bar",
+  "",
+  "现金（支付）",
+  "副词",
+  "购物金钱",
+  "Ich zahle bar.",
+  "我付现金。",
+  0
+ ],
+ [
+  "der Bauch",
+  "die Bäuche",
+  "肚子",
+  "名词",
+  "健康身体",
+  "Mein Bauch tut weh.",
+  "我肚子疼。",
+  0
+ ],
+ [
+  "der Baum",
+  "die Bäume",
+  "树",
+  "名词",
+  "天气自然",
+  "Der Baum ist grün.",
+  "这棵树是绿色的。",
+  0
+ ],
+ [
+  "bedeuten",
+  "",
+  "意思是",
+  "动词",
+  "工作学习",
+  "Was bedeutet das Wort?",
+  "这个词是什么意思？",
+  1
+ ],
+ [
+  "beginnen",
+  "",
+  "开始",
+  "动词",
+  "日常动词",
+  "Ich beginne heute mit Deutsch.",
+  "我今天开始学德语。",
+  0
+ ],
+ [
+  "bei",
+  "",
+  "在……处；在……附近",
+  "介词",
+  "语法小词",
+  "Ich wohne bei meiner Familie.",
+  "我和家人住在一起。",
+  1
+ ],
+ [
+  "beide",
+  "",
+  "两个都；双方",
+  "代词",
+  "语法小词",
+  "Beide Kinder sind hier.",
+  "两个孩子都在这里。",
+  0
+ ],
+ [
+  "das Bein",
+  "die Beine",
+  "腿",
+  "名词",
+  "健康身体",
+  "Mein Bein tut weh.",
+  "我的腿疼。",
+  1
+ ],
+ [
+  "das Beispiel",
+  "die Beispiele",
+  "例子",
+  "名词",
+  "工作学习",
+  "Ich brauche ein Beispiel, bitte.",
+  "我需要一个例子，谢谢。",
+  0
+ ],
+ [
+  "zum Beispiel",
+  "",
+  "例如",
+  "短语",
+  "语法小词",
+  "Ich koche gern Suppe, zum Beispiel Tomatensuppe.",
+  "我喜欢做汤，例如西红柿汤。",
+  1
+ ],
+ [
+  "bekannt",
+  "",
+  "著名的；认识的",
+  "形容词",
+  "形容描述",
+  "Die Stadt ist bekannt.",
+  "这座城市很有名。",
+  0
+ ],
+ [
+  "der/die Bekannte",
+  "die Bekannten",
+  "熟人",
+  "名词",
+  "个人家庭",
+  "Ein Bekannter wohnt hier.",
+  "一个熟人住在这里。",
+  0
+ ],
+ [
+  "bekommen",
+  "",
+  "得到；收到",
+  "动词",
+  "日常动词",
+  "Ich bekomme eine E-Mail.",
+  "我收到一封邮件。",
+  1
+ ],
+ [
+  "benutzen",
+  "",
+  "使用",
+  "动词",
+  "日常动词",
+  "Ich benutze mein Handy.",
+  "我用我的手机。",
+  0
+ ],
+ [
+  "der Beruf",
+  "die Berufe",
+  "职业",
+  "名词",
+  "工作学习",
+  "Mein Beruf ist Koch.",
+  "我的职业是厨师。",
+  1
+ ],
+ [
+  "besetzt",
+  "",
+  "占线的；被占的",
+  "形容词",
+  "形容描述",
+  "Der Platz ist besetzt.",
+  "这个座位有人了。",
+  0
+ ],
+ [
+  "besichtigen",
+  "",
+  "参观",
+  "动词",
+  "休闲娱乐",
+  "Wir besichtigen die Stadt.",
+  "我们参观这座城市。",
+  0
+ ],
+ [
+  "besser",
+  "",
+  "更好",
+  "形容词",
+  "形容描述",
+  "Ich spreche heute besser Deutsch.",
+  "我今天德语说得更好了。",
+  0
+ ],
+ [
+  "bestellen",
+  "",
+  "点餐；订购",
+  "动词",
+  "食物饮料",
+  "Ich bestelle einen Kaffee.",
+  "我点一杯咖啡。",
+  1
+ ],
+ [
+  "besuchen",
+  "",
+  "拜访；参观",
+  "动词",
+  "休闲娱乐",
+  "Ich besuche meinen Freund.",
+  "我去看我的朋友。",
+  0
+ ],
+ [
+  "das Bett",
+  "die Betten",
+  "床",
+  "名词",
+  "住房",
+  "Das Bett ist bequem.",
+  "这张床很舒服。",
+  0
+ ],
+ [
+  "bezahlen",
+  "",
+  "付款",
+  "动词",
+  "购物金钱",
+  "Ich bezahle im Supermarkt an der Kasse.",
+  "我在超市收银台付款。",
+  1
+ ],
+ [
+  "das Bier",
+  "die Biere",
+  "啤酒",
+  "名词",
+  "食物饮料",
+  "Ein Bier, bitte.",
+  "请来一杯啤酒。",
+  0
+ ],
+ [
+  "das Bild",
+  "die Bilder",
+  "图片；照片",
+  "名词",
+  "休闲娱乐",
+  "Ich mache ein Bild mit meinem Handy.",
+  "我用手机拍一张照片。",
+  0
+ ],
+ [
+  "billig",
+  "",
+  "便宜的",
+  "形容词",
+  "购物金钱",
+  "Ich kaufe das billige Brot.",
+  "我买这个便宜的面包。",
+  0
+ ],
+ [
+  "die Birne",
+  "die Birnen",
+  "梨",
+  "名词",
+  "食物饮料",
+  "Ich esse eine Birne.",
+  "我吃一个梨。",
+  0
+ ],
+ [
+  "bis",
+  "",
+  "直到；到……为止",
+  "介词",
+  "语法小词",
+  "Ich warte bis morgen.",
+  "我等到明天。",
+  1
+ ],
+ [
+  "bisschen",
+  "",
+  "一点儿",
+  "副词",
+  "语法小词",
+  "Ich spreche ein bisschen Deutsch.",
+  "我会说一点德语。",
+  1
+ ],
+ [
+  "bitte",
+  "",
+  "请；不客气",
+  "副词",
+  "其他日常",
+  "Ein Wasser, bitte.",
+  "请来一杯水。",
+  1
+ ],
+ [
+  "die Bitte",
+  "die Bitten",
+  "请求",
+  "名词",
+  "其他日常",
+  "Ich habe eine Bitte.",
+  "我有一个请求。",
+  0
+ ],
+ [
+  "bitten",
+  "",
+  "请求",
+  "动词",
+  "日常动词",
+  "Im Deutschkurs bitte ich um Hilfe.",
+  "德语课上我请求帮助。",
+  0
+ ],
+ [
+  "bitter",
+  "",
+  "苦的",
+  "形容词",
+  "食物饮料",
+  "Mein Kaffee ist bitter.",
+  "我的咖啡很苦。",
+  0
+ ],
+ [
+  "bleiben",
+  "",
+  "停留；留下",
+  "动词",
+  "日常动词",
+  "Ich bleibe heute zu Hause.",
+  "我今天待在家。",
+  1
+ ],
+ [
+  "der Bleistift",
+  "die Bleistifte",
+  "铅笔",
+  "名词",
+  "工作学习",
+  "Ich schreibe mit einem Bleistift im Deutschkurs.",
+  "我在德语课上用铅笔写字。",
+  0
+ ],
+ [
+  "die Blume",
+  "die Blumen",
+  "花",
+  "名词",
+  "天气自然",
+  "Die Blume ist rot.",
+  "这朵花是红色的。",
+  0
+ ],
+ [
+  "böse",
+  "",
+  "生气的；坏的",
+  "形容词",
+  "形容描述",
+  "Anna ist böse auf mich.",
+  "安娜生我的气。",
+  0
+ ],
+ [
+  "brauchen",
+  "",
+  "需要",
+  "动词",
+  "日常动词",
+  "Ich brauche ein Wörterbuch.",
+  "我需要一本词典。",
+  1
+ ],
+ [
+  "breit",
+  "",
+  "宽的",
+  "形容词",
+  "形容描述",
+  "Die Straße ist breit.",
+  "这条街很宽。",
+  0
+ ],
+ [
+  "der Brief",
+  "die Briefe",
+  "信",
+  "名词",
+  "办事服务",
+  "Der Brief ist für dich.",
+  "这封信是给你的。",
+  0
+ ],
+ [
+  "die Briefmarke",
+  "die Briefmarken",
+  "邮票",
+  "名词",
+  "办事服务",
+  "Ich kaufe eine Briefmarke.",
+  "我买一张邮票。",
+  0
+ ],
+ [
+  "bringen",
+  "",
+  "带来；送",
+  "动词",
+  "日常动词",
+  "Bring mir bitte Wasser.",
+  "请给我拿水来。",
+  1
+ ],
+ [
+  "das Brot",
+  "die Brote",
+  "面包",
+  "名词",
+  "食物饮料",
+  "Ich kaufe Brot im Supermarkt.",
+  "我在超市买面包。",
+  1
+ ],
+ [
+  "das Brötchen",
+  "die Brötchen",
+  "小面包",
+  "名词",
+  "食物饮料",
+  "Ich esse ein Brötchen.",
+  "我吃一个小面包。",
+  1
+ ],
+ [
+  "der Bruder",
+  "die Brüder",
+  "兄弟",
+  "名词",
+  "个人家庭",
+  "Mein Bruder wohnt in Berlin.",
+  "我兄弟住在柏林。",
+  1
+ ],
+ [
+  "das Buch",
+  "die Bücher",
+  "书",
+  "名词",
+  "工作学习",
+  "Ich lerne Deutsch mit einem Buch.",
+  "我用一本书学德语。",
+  1
+ ],
+ [
+  "der Buchstabe",
+  "die Buchstaben",
+  "字母",
+  "名词",
+  "工作学习",
+  "Der erste Buchstabe von Tom ist J.",
+  "Tom 的第一个字母是 J。",
+  0
+ ],
+ [
+  "buchstabieren",
+  "",
+  "拼读（字母）",
+  "动词",
+  "工作学习",
+  "Ich buchstabiere meinen Namen: J-A-C-K.",
+  "我拼读我的名字：J-A-C-K。",
+  1
+ ],
+ [
+  "der Bus",
+  "die Busse",
+  "公交车",
+  "名词",
+  "出行交通",
+  "Ich fahre mit dem Bus zum Deutschkurs.",
+  "我坐公交车去德语课。",
+  1
+ ],
+ [
+  "die Butter",
+  "",
+  "黄油",
+  "名词",
+  "食物饮料",
+  "Ich mag Brot mit Butter.",
+  "我喜欢黄油面包。",
+  0
+ ]
+]

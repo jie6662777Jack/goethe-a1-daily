@@ -1,0 +1,4064 @@
+{
+ "(sich) anmelden": {
+  "form": [
+   "melde",
+   "an"
+  ],
+  "note": "可分动词：anmelden 在句中分开 → melde … an（an 放句尾）。sich 随主语变（mich/dich/sich）。"
+ },
+ "(sich) anziehen": {
+  "form": [
+   "ziehe",
+   "an"
+  ],
+  "note": "可分动词：anziehen 在句中分开 → ziehe … an（an 放句尾）。sich 随主语变（mich/dich/sich）。"
+ },
+ "(sich) ausziehen": {
+  "form": [
+   "ziehe",
+   "aus"
+  ],
+  "note": "可分动词：ausziehen 在句中分开 → ziehe … aus（aus 放句尾）。"
+ },
+ "(sich) treffen": {
+  "form": [
+   "treffen"
+  ],
+  "note": ""
+ },
+ "(sich) vorstellen": {
+  "form": [
+   "stelle",
+   "vor"
+  ],
+  "note": "sich vorstellen 是「介绍自己」，句中分开：Ich stelle mich vor（我介绍一下自己）。sich 随主语变。"
+ },
+ "(sich) waschen": {
+  "form": [
+   "wasche"
+  ],
+  "note": "例句里是变位形式：waschen → ich wasche。"
+ },
+ "Achtung": {
+  "form": [
+   "Achtung"
+  ],
+  "note": ""
+ },
+ "Lieblings-": {
+  "form": [
+   "Lieblingsessen"
+  ],
+  "note": "Lieblings- 是前缀，后面拼名词：Lieblings + Essen = 最喜欢的食物。"
+ },
+ "Rad fahren": {
+  "form": [
+   "fahre",
+   "Rad"
+  ],
+  "note": "Rad fahren 在句中分开：ich fahre … Rad（我骑自行车）。"
+ },
+ "Sie": {
+  "form": [
+   "Sie"
+  ],
+  "note": ""
+ },
+ "ab": {
+  "form": [
+   "Ab"
+  ],
+  "note": ""
+ },
+ "aber": {
+  "form": [
+   "aber"
+  ],
+  "note": ""
+ },
+ "abfahren": {
+  "form": [
+   "fährt",
+   "ab"
+  ],
+  "note": "可分动词：abfahren 在句中分开 → fährt … ab（ab 放句尾）。"
+ },
+ "abgeben": {
+  "form": [
+   "gebe",
+   "ab"
+  ],
+  "note": "可分动词：abgeben 在句中分开 → gebe … ab（ab 放句尾）。"
+ },
+ "abholen": {
+  "form": [
+   "hole",
+   "ab"
+  ],
+  "note": "可分动词：abholen 在句中分开 → hole … ab（ab 放句尾）。"
+ },
+ "all-": {
+  "form": [
+   "Alle"
+  ],
+  "note": "all- 要加词尾：alle Kinder（所有孩子）。"
+ },
+ "allein": {
+  "form": [
+   "allein"
+  ],
+  "note": ""
+ },
+ "also": {
+  "form": [
+   "also"
+  ],
+  "note": ""
+ },
+ "alt": {
+  "form": [
+   "alt"
+  ],
+  "note": ""
+ },
+ "an": {
+  "form": [
+   "am"
+  ],
+  "note": "an + dem 合并成 am（在周一）。"
+ },
+ "anbieten": {
+  "form": [
+   "biete",
+   "an"
+  ],
+  "note": "可分动词：anbieten 在句中分开 → biete … an（an 放句尾）。"
+ },
+ "ander-": {
+  "form": [
+   "andere"
+  ],
+  "note": "ander- 要加词尾：das andere Buch（另外那本书）。"
+ },
+ "anfangen": {
+  "form": [
+   "fängt",
+   "an"
+  ],
+  "note": "可分动词：anfangen 在句中分开 → fängt … an（an 放句尾）。"
+ },
+ "anklicken": {
+  "form": [
+   "klicken",
+   "an"
+  ],
+  "note": "可分动词：anklicken 在句中分开 → klicken … an（an 放句尾）。"
+ },
+ "ankommen": {
+  "form": [
+   "komme",
+   "an"
+  ],
+  "note": "可分动词：ankommen 在句中分开 → komme … an（an 放句尾）。"
+ },
+ "ankreuzen": {
+  "form": [
+   "kreuzen",
+   "an"
+  ],
+  "note": "可分动词：ankreuzen 在句中分开 → kreuzen … an（an 放句尾）。"
+ },
+ "anmachen": {
+  "form": [
+   "Mach",
+   "an"
+  ],
+  "note": "可分动词：anmachen 在句中分开 → Mach … an（an 放句尾）。"
+ },
+ "anrufen": {
+  "form": [
+   "rufe",
+   "an"
+  ],
+  "note": "可分动词：anrufen 在句中分开 → rufe … an（an 放句尾）。"
+ },
+ "antworten": {
+  "form": [
+   "antworte"
+  ],
+  "note": "例句里是变位形式：antworten → ich antworte。"
+ },
+ "arbeiten": {
+  "form": [
+   "arbeite"
+  ],
+  "note": "例句里是变位形式：arbeiten → ich arbeite。"
+ },
+ "arbeitslos": {
+  "form": [
+   "arbeitslos"
+  ],
+  "note": ""
+ },
+ "auch": {
+  "form": [
+   "auch"
+  ],
+  "note": ""
+ },
+ "auf": {
+  "form": [
+   "auf"
+  ],
+  "note": ""
+ },
+ "aufhören": {
+  "form": [
+   "hört",
+   "auf"
+  ],
+  "note": "可分动词：aufhören 在句中分开 → hört … auf（auf 放句尾）。"
+ },
+ "aufstehen": {
+  "form": [
+   "stehe",
+   "auf"
+  ],
+  "note": "可分动词：aufstehen 在句中分开 → stehe … auf（auf 放句尾）。"
+ },
+ "aus": {
+  "form": [
+   "aus"
+  ],
+  "note": ""
+ },
+ "ausfüllen": {
+  "form": [
+   "füllen",
+   "aus"
+  ],
+  "note": "可分动词：ausfüllen 在句中分开 → füllen … aus（aus 放句尾）。"
+ },
+ "ausmachen": {
+  "form": [
+   "mache",
+   "aus"
+  ],
+  "note": "可分动词：ausmachen 在句中分开 → mache … aus（aus 放句尾）。"
+ },
+ "aussehen": {
+  "form": [
+   "sehe",
+   "aus"
+  ],
+  "note": "可分动词：aussehen 在句中分开 → sehe … aus（aus 放句尾）。"
+ },
+ "aussteigen": {
+  "form": [
+   "steige",
+   "aus"
+  ],
+  "note": "可分动词：aussteigen 在句中分开 → steige … aus（aus 放句尾）。"
+ },
+ "baden": {
+  "form": [
+   "bade"
+  ],
+  "note": "例句里是变位形式：baden → ich bade。"
+ },
+ "bald": {
+  "form": [
+   "bald"
+  ],
+  "note": ""
+ },
+ "bar": {
+  "form": [
+   "bar"
+  ],
+  "note": ""
+ },
+ "bedeuten": {
+  "form": [
+   "bedeutet"
+  ],
+  "note": "例句里是变位形式：bedeuten → bedeutet。"
+ },
+ "beginnen": {
+  "form": [
+   "beginne"
+  ],
+  "note": "例句里是变位形式：beginnen → ich beginne。"
+ },
+ "bei": {
+  "form": [
+   "bei"
+  ],
+  "note": ""
+ },
+ "beide": {
+  "form": [
+   "Beide"
+  ],
+  "note": ""
+ },
+ "bekannt": {
+  "form": [
+   "bekannt"
+  ],
+  "note": ""
+ },
+ "bekommen": {
+  "form": [
+   "bekomme"
+  ],
+  "note": "例句里是变位形式：bekommen → ich bekomme。"
+ },
+ "benutzen": {
+  "form": [
+   "benutze"
+  ],
+  "note": "例句里是变位形式：benutzen → ich benutze。"
+ },
+ "besetzt": {
+  "form": [
+   "besetzt"
+  ],
+  "note": ""
+ },
+ "besichtigen": {
+  "form": [
+   "besichtigen"
+  ],
+  "note": ""
+ },
+ "besser": {
+  "form": [
+   "besser"
+  ],
+  "note": ""
+ },
+ "bestellen": {
+  "form": [
+   "bestelle"
+  ],
+  "note": "例句里是变位形式：bestellen → ich bestelle。"
+ },
+ "besuchen": {
+  "form": [
+   "besuche"
+  ],
+  "note": "例句里是变位形式：besuchen → ich besuche。"
+ },
+ "bezahlen": {
+  "form": [
+   "bezahle"
+  ],
+  "note": "例句里是变位形式：bezahlen → ich bezahle。"
+ },
+ "billig": {
+  "form": [
+   "billige"
+  ],
+  "note": "词尾变化：billig → billige（词尾随名词变）。"
+ },
+ "bis": {
+  "form": [
+   "bis"
+  ],
+  "note": ""
+ },
+ "bisschen": {
+  "form": [
+   "bisschen"
+  ],
+  "note": ""
+ },
+ "bitte": {
+  "form": [
+   "bitte"
+  ],
+  "note": ""
+ },
+ "bitten": {
+  "form": [
+   "bitte"
+  ],
+  "note": "例句里是变位形式：bitten → ich bitte。"
+ },
+ "bitter": {
+  "form": [
+   "bitter"
+  ],
+  "note": ""
+ },
+ "bleiben": {
+  "form": [
+   "bleibe"
+  ],
+  "note": "例句里是变位形式：bleiben → ich bleibe。"
+ },
+ "brauchen": {
+  "form": [
+   "brauche"
+  ],
+  "note": "例句里是变位形式：brauchen → ich brauche。"
+ },
+ "breit": {
+  "form": [
+   "breit"
+  ],
+  "note": ""
+ },
+ "bringen": {
+  "form": [
+   "Bring"
+  ],
+  "note": "例句里是命令式（请……）：bringen → Bring …！"
+ },
+ "buchstabieren": {
+  "form": [
+   "buchstabiere"
+  ],
+  "note": "例句里是变位形式：buchstabieren → ich buchstabiere。"
+ },
+ "böse": {
+  "form": [
+   "böse"
+  ],
+  "note": ""
+ },
+ "circa": {
+  "form": [
+   "circa"
+  ],
+  "note": ""
+ },
+ "da": {
+  "form": [
+   "da"
+  ],
+  "note": ""
+ },
+ "daneben": {
+  "form": [
+   "daneben"
+  ],
+  "note": ""
+ },
+ "danke": {
+  "form": [
+   "Danke"
+  ],
+  "note": ""
+ },
+ "danken": {
+  "form": [
+   "danke"
+  ],
+  "note": "例句里是变位形式：danken → ich danke。"
+ },
+ "dann": {
+  "form": [
+   "dann"
+  ],
+  "note": ""
+ },
+ "das Alter": {
+  "form": [
+   "Alter"
+  ],
+  "note": ""
+ },
+ "das Angebot": {
+  "form": [
+   "Das",
+   "Angebot"
+  ],
+  "note": ""
+ },
+ "das Apartment": {
+  "form": [
+   "Das",
+   "Apartment"
+  ],
+  "note": ""
+ },
+ "das Auge": {
+  "form": [
+   "Augen"
+  ],
+  "note": "例句里是复数形式：Auge → Augen。"
+ },
+ "das Ausland": {
+  "form": [
+   "Ausland"
+  ],
+  "note": ""
+ },
+ "das Auto": {
+  "form": [
+   "Das",
+   "Auto"
+  ],
+  "note": ""
+ },
+ "das Baby": {
+  "form": [
+   "Das",
+   "Baby"
+  ],
+  "note": ""
+ },
+ "das Bad": {
+  "form": [
+   "Das",
+   "Bad"
+  ],
+  "note": ""
+ },
+ "das Bein": {
+  "form": [
+   "Bein"
+  ],
+  "note": ""
+ },
+ "das Beispiel": {
+  "form": [
+   "Beispiel"
+  ],
+  "note": ""
+ },
+ "das Bett": {
+  "form": [
+   "Das",
+   "Bett"
+  ],
+  "note": ""
+ },
+ "das Bier": {
+  "form": [
+   "Bier"
+  ],
+  "note": ""
+ },
+ "das Bild": {
+  "form": [
+   "Bild"
+  ],
+  "note": ""
+ },
+ "das Brot": {
+  "form": [
+   "Brot"
+  ],
+  "note": ""
+ },
+ "das Brötchen": {
+  "form": [
+   "Brötchen"
+  ],
+  "note": ""
+ },
+ "das Buch": {
+  "form": [
+   "Buch"
+  ],
+  "note": ""
+ },
+ "das Café": {
+  "form": [
+   "Café"
+  ],
+  "note": ""
+ },
+ "das Datum": {
+  "form": [
+   "Datum"
+  ],
+  "note": ""
+ },
+ "das Doppelzimmer": {
+  "form": [
+   "Doppelzimmer"
+  ],
+  "note": ""
+ },
+ "das Dorf": {
+  "form": [
+   "Dorf"
+  ],
+  "note": ""
+ },
+ "das Ei": {
+  "form": [
+   "Ei"
+  ],
+  "note": ""
+ },
+ "das Einzelzimmer": {
+  "form": [
+   "Einzelzimmer"
+  ],
+  "note": ""
+ },
+ "das Ende": {
+  "form": [
+   "Ende"
+  ],
+  "note": ""
+ },
+ "das Ergebnis": {
+  "form": [
+   "Das",
+   "Ergebnis"
+  ],
+  "note": ""
+ },
+ "das Essen": {
+  "form": [
+   "Das",
+   "Essen"
+  ],
+  "note": ""
+ },
+ "das Fahrrad": {
+  "form": [
+   "Fahrrad"
+  ],
+  "note": ""
+ },
+ "das Fax": {
+  "form": [
+   "Fax"
+  ],
+  "note": ""
+ },
+ "das Feuer": {
+  "form": [
+   "Das",
+   "Feuer"
+  ],
+  "note": ""
+ },
+ "das Fieber": {
+  "form": [
+   "Fieber"
+  ],
+  "note": ""
+ },
+ "das Fleisch": {
+  "form": [
+   "Fleisch"
+  ],
+  "note": ""
+ },
+ "das Flugzeug": {
+  "form": [
+   "Das",
+   "Flugzeug"
+  ],
+  "note": ""
+ },
+ "das Formular": {
+  "form": [
+   "das",
+   "Formular"
+  ],
+  "note": ""
+ },
+ "das Foto": {
+  "form": [
+   "Foto"
+  ],
+  "note": ""
+ },
+ "das Frühstück": {
+  "form": [
+   "Frühstück"
+  ],
+  "note": ""
+ },
+ "das Geburtsjahr": {
+  "form": [
+   "Geburtsjahr"
+  ],
+  "note": ""
+ },
+ "das Geld": {
+  "form": [
+   "Geld"
+  ],
+  "note": ""
+ },
+ "das Gemüse": {
+  "form": [
+   "Gemüse"
+  ],
+  "note": ""
+ },
+ "das Gepäck": {
+  "form": [
+   "Gepäck"
+  ],
+  "note": ""
+ },
+ "das Geschenk": {
+  "form": [
+   "Das",
+   "Geschenk"
+  ],
+  "note": ""
+ },
+ "das Geschäft": {
+  "form": [
+   "Das",
+   "Geschäft"
+  ],
+  "note": ""
+ },
+ "das Gespräch": {
+  "form": [
+   "Gespräch"
+  ],
+  "note": ""
+ },
+ "das Getränk": {
+  "form": [
+   "Getränk"
+  ],
+  "note": ""
+ },
+ "das Gewicht": {
+  "form": [
+   "Gewicht"
+  ],
+  "note": ""
+ },
+ "das Glas": {
+  "form": [
+   "Glas"
+  ],
+  "note": ""
+ },
+ "das Gleis": {
+  "form": [
+   "Gleis"
+  ],
+  "note": ""
+ },
+ "das Glück": {
+  "form": [
+   "Glück"
+  ],
+  "note": ""
+ },
+ "das Haar": {
+  "form": [
+   "Haar"
+  ],
+  "note": ""
+ },
+ "das Handy": {
+  "form": [
+   "Handy"
+  ],
+  "note": ""
+ },
+ "das Haus": {
+  "form": [
+   "Das",
+   "Haus"
+  ],
+  "note": ""
+ },
+ "das Hobby": {
+  "form": [
+   "Hobby"
+  ],
+  "note": ""
+ },
+ "das Hotel": {
+  "form": [
+   "Das",
+   "Hotel"
+  ],
+  "note": ""
+ },
+ "das Hähnchen": {
+  "form": [
+   "Hähnchen"
+  ],
+  "note": ""
+ },
+ "das Internet": {
+  "form": [
+   "Internet"
+  ],
+  "note": ""
+ },
+ "das Kind": {
+  "form": [
+   "Das",
+   "Kind"
+  ],
+  "note": ""
+ },
+ "das Kino": {
+  "form": [
+   "Kino"
+  ],
+  "note": ""
+ },
+ "das Konto": {
+  "form": [
+   "Konto"
+  ],
+  "note": ""
+ },
+ "das Land": {
+  "form": [
+   "Land"
+  ],
+  "note": ""
+ },
+ "das Leben": {
+  "form": [
+   "Leben"
+  ],
+  "note": ""
+ },
+ "das Licht": {
+  "form": [
+   "das",
+   "Licht"
+  ],
+  "note": ""
+ },
+ "das Lied": {
+  "form": [
+   "Lied"
+  ],
+  "note": ""
+ },
+ "das Lokal": {
+  "form": [
+   "Lokal"
+  ],
+  "note": ""
+ },
+ "das Meer": {
+  "form": [
+   "Meer"
+  ],
+  "note": ""
+ },
+ "das Mädchen": {
+  "form": [
+   "Das",
+   "Mädchen"
+  ],
+  "note": ""
+ },
+ "das Obst": {
+  "form": [
+   "Obst"
+  ],
+  "note": ""
+ },
+ "das Papier": {
+  "form": [
+   "Papier"
+  ],
+  "note": ""
+ },
+ "das Praktikum": {
+  "form": [
+   "Praktikum"
+  ],
+  "note": ""
+ },
+ "das Problem": {
+  "form": [
+   "Problem"
+  ],
+  "note": ""
+ },
+ "das Reisebüro": {
+  "form": [
+   "Das",
+   "Reisebüro"
+  ],
+  "note": ""
+ },
+ "das Restaurant": {
+  "form": [
+   "Restaurant"
+  ],
+  "note": ""
+ },
+ "das Salz": {
+  "form": [
+   "Salz"
+  ],
+  "note": ""
+ },
+ "das Schild": {
+  "form": [
+   "Das",
+   "Schild"
+  ],
+  "note": ""
+ },
+ "das Schwimmbad": {
+  "form": [
+   "Das",
+   "Schwimmbad"
+  ],
+  "note": ""
+ },
+ "das Sofa": {
+  "form": [
+   "Das",
+   "Sofa"
+  ],
+  "note": ""
+ },
+ "das Taxi": {
+  "form": [
+   "Das",
+   "Taxi"
+  ],
+  "note": ""
+ },
+ "das Telefon": {
+  "form": [
+   "Das",
+   "Telefon"
+  ],
+  "note": ""
+ },
+ "das Ticket": {
+  "form": [
+   "Ticket"
+  ],
+  "note": ""
+ },
+ "das Wasser": {
+  "form": [
+   "Wasser"
+  ],
+  "note": ""
+ },
+ "das Wetter": {
+  "form": [
+   "Das",
+   "Wetter"
+  ],
+  "note": ""
+ },
+ "das Wiedersehen": {
+  "form": [
+   "Wiedersehen"
+  ],
+  "note": ""
+ },
+ "das Wort": {
+  "form": [
+   "Wort"
+  ],
+  "note": ""
+ },
+ "das Zimmer": {
+  "form": [
+   "Zimmer"
+  ],
+  "note": ""
+ },
+ "das Öl": {
+  "form": [
+   "Öl"
+  ],
+  "note": ""
+ },
+ "dauern": {
+  "form": [
+   "dauert"
+  ],
+  "note": "例句里是变位形式：dauern → dauert。"
+ },
+ "dein": {
+  "form": [
+   "dein"
+  ],
+  "note": ""
+ },
+ "denn": {
+  "form": [
+   "denn"
+  ],
+  "note": ""
+ },
+ "der Anfang": {
+  "form": [
+   "Anfang"
+  ],
+  "note": ""
+ },
+ "der Anruf": {
+  "form": [
+   "Anruf"
+  ],
+  "note": ""
+ },
+ "der Apfel": {
+  "form": [
+   "Apfel"
+  ],
+  "note": ""
+ },
+ "der Arbeitsplatz": {
+  "form": [
+   "Arbeitsplatz"
+  ],
+  "note": ""
+ },
+ "der Arm": {
+  "form": [
+   "Arme"
+  ],
+  "note": "例句里是复数形式：Arm → Arme。"
+ },
+ "der Arzt": {
+  "form": [
+   "Arzt"
+  ],
+  "note": ""
+ },
+ "der Aufzug": {
+  "form": [
+   "Aufzug"
+  ],
+  "note": ""
+ },
+ "der Ausflug": {
+  "form": [
+   "Ausflug"
+  ],
+  "note": ""
+ },
+ "der Ausgang": {
+  "form": [
+   "Der",
+   "Ausgang"
+  ],
+  "note": ""
+ },
+ "der Ausländer": {
+  "form": [
+   "Ausländer"
+  ],
+  "note": ""
+ },
+ "der Ausweis": {
+  "form": [
+   "Ausweis"
+  ],
+  "note": ""
+ },
+ "der Bahnhof": {
+  "form": [
+   "Der",
+   "Bahnhof"
+  ],
+  "note": ""
+ },
+ "der Bahnsteig": {
+  "form": [
+   "Bahnsteig"
+  ],
+  "note": ""
+ },
+ "der Bauch": {
+  "form": [
+   "Bauch"
+  ],
+  "note": ""
+ },
+ "der Baum": {
+  "form": [
+   "Der",
+   "Baum"
+  ],
+  "note": ""
+ },
+ "der Beruf": {
+  "form": [
+   "Beruf"
+  ],
+  "note": ""
+ },
+ "der Bleistift": {
+  "form": [
+   "Bleistift"
+  ],
+  "note": ""
+ },
+ "der Brief": {
+  "form": [
+   "Der",
+   "Brief"
+  ],
+  "note": ""
+ },
+ "der Bruder": {
+  "form": [
+   "Bruder"
+  ],
+  "note": ""
+ },
+ "der Buchstabe": {
+  "form": [
+   "Buchstabe"
+  ],
+  "note": ""
+ },
+ "der Bus": {
+  "form": [
+   "Bus"
+  ],
+  "note": ""
+ },
+ "der Chef": {
+  "form": [
+   "Chef"
+  ],
+  "note": ""
+ },
+ "der Computer": {
+  "form": [
+   "Computer"
+  ],
+  "note": ""
+ },
+ "der Dank": {
+  "form": [
+   "Dank"
+  ],
+  "note": ""
+ },
+ "der Doktor": {
+  "form": [
+   "Der",
+   "Doktor"
+  ],
+  "note": ""
+ },
+ "der Drucker": {
+  "form": [
+   "Der",
+   "Drucker"
+  ],
+  "note": ""
+ },
+ "der Durst": {
+  "form": [
+   "Durst"
+  ],
+  "note": ""
+ },
+ "der Ehemann": {
+  "form": [
+   "Ehemann"
+  ],
+  "note": ""
+ },
+ "der Eingang": {
+  "form": [
+   "Der",
+   "Eingang"
+  ],
+  "note": ""
+ },
+ "der Eintritt": {
+  "form": [
+   "Der",
+   "Eintritt"
+  ],
+  "note": ""
+ },
+ "der Empfänger": {
+  "form": [
+   "Der",
+   "Empfänger"
+  ],
+  "note": ""
+ },
+ "der Erwachsene": {
+  "form": [
+   "Der",
+   "Erwachsene"
+  ],
+  "note": ""
+ },
+ "der Fahrer": {
+  "form": [
+   "Der",
+   "Fahrer"
+  ],
+  "note": ""
+ },
+ "der Familienname": {
+  "form": [
+   "Familienname"
+  ],
+  "note": ""
+ },
+ "der Familienstand": {
+  "form": [
+   "Familienstand"
+  ],
+  "note": ""
+ },
+ "der Fehler": {
+  "form": [
+   "Fehler"
+  ],
+  "note": ""
+ },
+ "der Feierabend": {
+  "form": [
+   "Feierabend"
+  ],
+  "note": ""
+ },
+ "der Feiertag": {
+  "form": [
+   "Feiertag"
+  ],
+  "note": ""
+ },
+ "der Film": {
+  "form": [
+   "Der",
+   "Film"
+  ],
+  "note": ""
+ },
+ "der Fisch": {
+  "form": [
+   "Fisch"
+  ],
+  "note": ""
+ },
+ "der Flughafen": {
+  "form": [
+   "Der",
+   "Flughafen"
+  ],
+  "note": ""
+ },
+ "der Freund": {
+  "form": [
+   "Freund"
+  ],
+  "note": ""
+ },
+ "der Fuß": {
+  "form": [
+   "Fuß"
+  ],
+  "note": "zu Fuß 是固定说法（步行）：Ich gehe zu Fuß（我步行去）。复数 die Füße。"
+ },
+ "der Fußball": {
+  "form": [
+   "Fußball"
+  ],
+  "note": ""
+ },
+ "der Garten": {
+  "form": [
+   "Garten"
+  ],
+  "note": ""
+ },
+ "der Gast": {
+  "form": [
+   "Gast"
+  ],
+  "note": ""
+ },
+ "der Geburtsort": {
+  "form": [
+   "Geburtsort"
+  ],
+  "note": ""
+ },
+ "der Geburtstag": {
+  "form": [
+   "Geburtstag"
+  ],
+  "note": ""
+ },
+ "der Glückwunsch": {
+  "form": [
+   "Glückwunsch"
+  ],
+  "note": ""
+ },
+ "der Grad": {
+  "form": [
+   "Grad"
+  ],
+  "note": ""
+ },
+ "der Großvater": {
+  "form": [
+   "Großvater"
+  ],
+  "note": ""
+ },
+ "der Gruß": {
+  "form": [
+   "Gruß"
+  ],
+  "note": ""
+ },
+ "der Herd": {
+  "form": [
+   "Herd"
+  ],
+  "note": ""
+ },
+ "der Herr": {
+  "form": [
+   "Herr"
+  ],
+  "note": ""
+ },
+ "der Hund": {
+  "form": [
+   "Der",
+   "Hund"
+  ],
+  "note": ""
+ },
+ "der Hunger": {
+  "form": [
+   "Hunger"
+  ],
+  "note": ""
+ },
+ "der Job": {
+  "form": [
+   "Job"
+  ],
+  "note": ""
+ },
+ "der Jugendliche": {
+  "form": [
+   "Der",
+   "Jugendliche"
+  ],
+  "note": ""
+ },
+ "der Junge": {
+  "form": [
+   "Der",
+   "Junge"
+  ],
+  "note": ""
+ },
+ "der Kaffee": {
+  "form": [
+   "Kaffee"
+  ],
+  "note": ""
+ },
+ "der Kindergarten": {
+  "form": [
+   "Kindergarten"
+  ],
+  "note": ""
+ },
+ "der Kiosk": {
+  "form": [
+   "Kiosk"
+  ],
+  "note": ""
+ },
+ "der Koffer": {
+  "form": [
+   "Koffer"
+  ],
+  "note": ""
+ },
+ "der Kollege": {
+  "form": [
+   "Kollege"
+  ],
+  "note": ""
+ },
+ "der Kopf": {
+  "form": [
+   "Kopf"
+  ],
+  "note": ""
+ },
+ "der Kuchen": {
+  "form": [
+   "Kuchen"
+  ],
+  "note": ""
+ },
+ "der Kugelschreiber": {
+  "form": [
+   "Kugelschreiber"
+  ],
+  "note": ""
+ },
+ "der Kunde": {
+  "form": [
+   "Der",
+   "Kunde"
+  ],
+  "note": ""
+ },
+ "der Kurs": {
+  "form": [
+   "Deutschkurs"
+  ],
+  "note": "例句里 Kurs 在复合词 Deutschkurs 里面。"
+ },
+ "der Kühlschrank": {
+  "form": [
+   "Kühlschrank"
+  ],
+  "note": ""
+ },
+ "der Laden": {
+  "form": [
+   "Der",
+   "Laden"
+  ],
+  "note": ""
+ },
+ "der Lehrer": {
+  "form": [
+   "Der",
+   "Lehrer"
+  ],
+  "note": ""
+ },
+ "der Lkw": {
+  "form": [
+   "Der",
+   "Lkw"
+  ],
+  "note": ""
+ },
+ "der Mann": {
+  "form": [
+   "Der",
+   "Mann"
+  ],
+  "note": ""
+ },
+ "der Mensch": {
+  "form": [
+   "Mensch"
+  ],
+  "note": ""
+ },
+ "der Moment": {
+  "form": [
+   "Moment"
+  ],
+  "note": ""
+ },
+ "der Mund": {
+  "form": [
+   "Mund"
+  ],
+  "note": ""
+ },
+ "der Name": {
+  "form": [
+   "Name"
+  ],
+  "note": ""
+ },
+ "der Opa": {
+  "form": [
+   "Opa"
+  ],
+  "note": ""
+ },
+ "der Ort": {
+  "form": [
+   "Der",
+   "Ort"
+  ],
+  "note": ""
+ },
+ "der Partner": {
+  "form": [
+   "Partner"
+  ],
+  "note": ""
+ },
+ "der Pass": {
+  "form": [
+   "Pass"
+  ],
+  "note": ""
+ },
+ "der Plan": {
+  "form": [
+   "Plan"
+  ],
+  "note": ""
+ },
+ "der Platz": {
+  "form": [
+   "Platz"
+  ],
+  "note": ""
+ },
+ "der Preis": {
+  "form": [
+   "Der",
+   "Preis"
+  ],
+  "note": ""
+ },
+ "der Prospekt": {
+  "form": [
+   "Prospekt"
+  ],
+  "note": ""
+ },
+ "der Raum": {
+  "form": [
+   "Der",
+   "Raum"
+  ],
+  "note": ""
+ },
+ "der Regen": {
+  "form": [
+   "Regen"
+  ],
+  "note": ""
+ },
+ "der Reis": {
+  "form": [
+   "Reis"
+  ],
+  "note": ""
+ },
+ "der Reiseführer": {
+  "form": [
+   "Der",
+   "Reiseführer"
+  ],
+  "note": ""
+ },
+ "der Saft": {
+  "form": [
+   "Saft"
+  ],
+  "note": ""
+ },
+ "der Salat": {
+  "form": [
+   "Salat"
+  ],
+  "note": ""
+ },
+ "der Satz": {
+  "form": [
+   "Satz"
+  ],
+  "note": ""
+ },
+ "der Schalter": {
+  "form": [
+   "Der",
+   "Schalter"
+  ],
+  "note": ""
+ },
+ "der Schinken": {
+  "form": [
+   "Schinken"
+  ],
+  "note": ""
+ },
+ "der Schluss": {
+  "form": [
+   "Schluss"
+  ],
+  "note": ""
+ },
+ "der Schlüssel": {
+  "form": [
+   "Schlüssel"
+  ],
+  "note": ""
+ },
+ "der Schrank": {
+  "form": [
+   "Schrank"
+  ],
+  "note": ""
+ },
+ "der Schuh": {
+  "form": [
+   "Schuhe"
+  ],
+  "note": "例句里是复数形式：Schuh → Schuhe。"
+ },
+ "der Schüler": {
+  "form": [
+   "Der",
+   "Schüler"
+  ],
+  "note": ""
+ },
+ "der See": {
+  "form": [
+   "Der",
+   "See"
+  ],
+  "note": ""
+ },
+ "der Sohn": {
+  "form": [
+   "Sohn"
+  ],
+  "note": ""
+ },
+ "der Sport": {
+  "form": [
+   "Sport"
+  ],
+  "note": ""
+ },
+ "der Stock": {
+  "form": [
+   "Stock"
+  ],
+  "note": ""
+ },
+ "der Student": {
+  "form": [
+   "Der",
+   "Student"
+  ],
+  "note": ""
+ },
+ "der Tee": {
+  "form": [
+   "Tee"
+  ],
+  "note": ""
+ },
+ "der Termin": {
+  "form": [
+   "Termin"
+  ],
+  "note": ""
+ },
+ "der Test": {
+  "form": [
+   "Test"
+  ],
+  "note": ""
+ },
+ "der Text": {
+  "form": [
+   "Text"
+  ],
+  "note": ""
+ },
+ "der Tisch": {
+  "form": [
+   "Der",
+   "Tisch"
+  ],
+  "note": ""
+ },
+ "der Unterricht": {
+  "form": [
+   "Unterricht"
+  ],
+  "note": ""
+ },
+ "der Urlaub": {
+  "form": [
+   "Urlaub"
+  ],
+  "note": ""
+ },
+ "der Vater": {
+  "form": [
+   "Vater"
+  ],
+  "note": ""
+ },
+ "der Verkäufer": {
+  "form": [
+   "Der",
+   "Verkäufer"
+  ],
+  "note": ""
+ },
+ "der Vermieter": {
+  "form": [
+   "Der",
+   "Vermieter"
+  ],
+  "note": ""
+ },
+ "der Verwandte": {
+  "form": [
+   "Verwandten"
+  ],
+  "note": "例句里是复数形式：Verwandte → Verwandten。"
+ },
+ "der Vorname": {
+  "form": [
+   "Vorname"
+  ],
+  "note": ""
+ },
+ "der Wein": {
+  "form": [
+   "Der",
+   "Wein"
+  ],
+  "note": ""
+ },
+ "der Wind": {
+  "form": [
+   "der",
+   "Wind"
+  ],
+  "note": ""
+ },
+ "der Zoll": {
+  "form": [
+   "Zoll"
+  ],
+  "note": ""
+ },
+ "der Zug": {
+  "form": [
+   "Zug"
+  ],
+  "note": ""
+ },
+ "der, die, das": {
+  "form": [
+   "Der",
+   "die",
+   "das"
+  ],
+  "note": "三个定冠词：der（阳）/ die（阴）/ das（中），名词连冠词一起记。"
+ },
+ "der/die Bekannte": {
+  "form": [
+   "Bekannter"
+  ],
+  "note": "例句里是阳性形式：ein Bekannter（一个熟人）；女性是 eine Bekannte。"
+ },
+ "dich": {
+  "form": [
+   "dich"
+  ],
+  "note": ""
+ },
+ "die Abfahrt": {
+  "form": [
+   "Die",
+   "Abfahrt"
+  ],
+  "note": ""
+ },
+ "die Adresse": {
+  "form": [
+   "Adresse"
+  ],
+  "note": ""
+ },
+ "die Anmeldung": {
+  "form": [
+   "Anmeldung"
+  ],
+  "note": ""
+ },
+ "die Antwort": {
+  "form": [
+   "Antwort"
+  ],
+  "note": ""
+ },
+ "die Arbeit": {
+  "form": [
+   "Arbeit"
+  ],
+  "note": ""
+ },
+ "die Aufgabe": {
+  "form": [
+   "Aufgabe"
+  ],
+  "note": ""
+ },
+ "die Auskunft": {
+  "form": [
+   "Auskunft"
+  ],
+  "note": ""
+ },
+ "die Autobahn": {
+  "form": [
+   "Die",
+   "Autobahn"
+  ],
+  "note": ""
+ },
+ "die Bahn": {
+  "form": [
+   "Bahn"
+  ],
+  "note": ""
+ },
+ "die Banane": {
+  "form": [
+   "Banane"
+  ],
+  "note": ""
+ },
+ "die Bank": {
+  "form": [
+   "Die",
+   "Bank"
+  ],
+  "note": ""
+ },
+ "die Birne": {
+  "form": [
+   "Birne"
+  ],
+  "note": ""
+ },
+ "die Bitte": {
+  "form": [
+   "Bitte"
+  ],
+  "note": ""
+ },
+ "die Blume": {
+  "form": [
+   "Die",
+   "Blume"
+  ],
+  "note": ""
+ },
+ "die Briefmarke": {
+  "form": [
+   "Briefmarke"
+  ],
+  "note": ""
+ },
+ "die Butter": {
+  "form": [
+   "Butter"
+  ],
+  "note": ""
+ },
+ "die Bäckerei": {
+  "form": [
+   "Bäckerei"
+  ],
+  "note": ""
+ },
+ "die CD": {
+  "form": [
+   "Die",
+   "CD"
+  ],
+  "note": ""
+ },
+ "die Chefin": {
+  "form": [
+   "Die",
+   "Chefin"
+  ],
+  "note": ""
+ },
+ "die Dame": {
+  "form": [
+   "Die",
+   "Dame"
+  ],
+  "note": ""
+ },
+ "die Disco": {
+  "form": [
+   "die",
+   "Disco"
+  ],
+  "note": ""
+ },
+ "die Durchsage": {
+  "form": [
+   "die",
+   "Durchsage"
+  ],
+  "note": ""
+ },
+ "die Dusche": {
+  "form": [
+   "Die",
+   "Dusche"
+  ],
+  "note": ""
+ },
+ "die E-Mail": {
+  "form": [
+   "E-Mail"
+  ],
+  "note": ""
+ },
+ "die Ecke": {
+  "form": [
+   "Ecke"
+  ],
+  "note": ""
+ },
+ "die Ehefrau": {
+  "form": [
+   "Ehefrau"
+  ],
+  "note": ""
+ },
+ "die Einladung": {
+  "form": [
+   "die",
+   "Einladung"
+  ],
+  "note": ""
+ },
+ "die Eltern": {
+  "form": [
+   "Eltern"
+  ],
+  "note": ""
+ },
+ "die Entschuldigung": {
+  "form": [
+   "Entschuldigung"
+  ],
+  "note": ""
+ },
+ "die Erwachsene": {
+  "form": [
+   "Die",
+   "Erwachsene"
+  ],
+  "note": ""
+ },
+ "die Fahrkarte": {
+  "form": [
+   "Fahrkarte"
+  ],
+  "note": ""
+ },
+ "die Familie": {
+  "form": [
+   "Familie"
+  ],
+  "note": ""
+ },
+ "die Farbe": {
+  "form": [
+   "Farben"
+  ],
+  "note": "例句里是复数形式：Farbe → Farben。"
+ },
+ "die Feier": {
+  "form": [
+   "Die",
+   "Feier"
+  ],
+  "note": ""
+ },
+ "die Firma": {
+  "form": [
+   "Die",
+   "Firma"
+  ],
+  "note": ""
+ },
+ "die Flasche": {
+  "form": [
+   "Flasche"
+  ],
+  "note": ""
+ },
+ "die Frage": {
+  "form": [
+   "Frage"
+  ],
+  "note": ""
+ },
+ "die Frau": {
+  "form": [
+   "Die",
+   "Frau"
+  ],
+  "note": ""
+ },
+ "die Freizeit": {
+  "form": [
+   "Freizeit"
+  ],
+  "note": ""
+ },
+ "die Freundin": {
+  "form": [
+   "Freundin"
+  ],
+  "note": ""
+ },
+ "die Führung": {
+  "form": [
+   "Die",
+   "Führung"
+  ],
+  "note": ""
+ },
+ "die Geschwister": {
+  "form": [
+   "Geschwister"
+  ],
+  "note": ""
+ },
+ "die Großeltern": {
+  "form": [
+   "Großeltern"
+  ],
+  "note": ""
+ },
+ "die Großmutter": {
+  "form": [
+   "Großmutter"
+  ],
+  "note": ""
+ },
+ "die Gruppe": {
+  "form": [
+   "Gruppe"
+  ],
+  "note": ""
+ },
+ "die Größe": {
+  "form": [
+   "Größe"
+  ],
+  "note": ""
+ },
+ "die Halbpension": {
+  "form": [
+   "Halbpension"
+  ],
+  "note": ""
+ },
+ "die Halle": {
+  "form": [
+   "Die",
+   "Halle"
+  ],
+  "note": ""
+ },
+ "die Haltestelle": {
+  "form": [
+   "Haltestelle"
+  ],
+  "note": ""
+ },
+ "die Hand": {
+  "form": [
+   "Hand"
+  ],
+  "note": ""
+ },
+ "die Hausaufgabe": {
+  "form": [
+   "die",
+   "Hausaufgabe"
+  ],
+  "note": ""
+ },
+ "die Hausfrau / der Hausmann": {
+  "form": [
+   "Hausfrau"
+  ],
+  "note": "女性 die Hausfrau（家庭主妇），男性 der Hausmann（家庭主夫）。"
+ },
+ "die Heimat": {
+  "form": [
+   "Heimat"
+  ],
+  "note": ""
+ },
+ "die Hilfe": {
+  "form": [
+   "Hilfe"
+  ],
+  "note": ""
+ },
+ "die Hochzeit": {
+  "form": [
+   "Die",
+   "Hochzeit"
+  ],
+  "note": ""
+ },
+ "die Information": {
+  "form": [
+   "Informationen"
+  ],
+  "note": "例句里是复数形式：Information → Informationen。"
+ },
+ "die Jacke": {
+  "form": [
+   "Jacke"
+  ],
+  "note": ""
+ },
+ "die Karte": {
+  "form": [
+   "Karte"
+  ],
+  "note": ""
+ },
+ "die Kartoffel": {
+  "form": [
+   "Kartoffeln"
+  ],
+  "note": "例句里是复数形式：Kartoffel → Kartoffeln。"
+ },
+ "die Kasse": {
+  "form": [
+   "Die",
+   "Kasse"
+  ],
+  "note": ""
+ },
+ "die Klasse": {
+  "form": [
+   "Klasse"
+  ],
+  "note": ""
+ },
+ "die Kleidung": {
+  "form": [
+   "Kleidung"
+  ],
+  "note": ""
+ },
+ "die Küche": {
+  "form": [
+   "Küche"
+  ],
+  "note": ""
+ },
+ "die Lebensmittel": {
+  "form": [
+   "Lebensmittel"
+  ],
+  "note": ""
+ },
+ "die Leute": {
+  "form": [
+   "Leute"
+  ],
+  "note": ""
+ },
+ "die Lösung": {
+  "form": [
+   "die",
+   "Lösung"
+  ],
+  "note": ""
+ },
+ "die Maschine": {
+  "form": [
+   "Die",
+   "Maschine"
+  ],
+  "note": ""
+ },
+ "die Miete": {
+  "form": [
+   "Die",
+   "Miete"
+  ],
+  "note": ""
+ },
+ "die Milch": {
+  "form": [
+   "Milch"
+  ],
+  "note": ""
+ },
+ "die Mitte": {
+  "form": [
+   "Mitte"
+  ],
+  "note": ""
+ },
+ "die Mutter": {
+  "form": [
+   "Mutter"
+  ],
+  "note": ""
+ },
+ "die Möbel": {
+  "form": [
+   "Die",
+   "Möbel"
+  ],
+  "note": ""
+ },
+ "die Nummer": {
+  "form": [
+   "Nummer"
+  ],
+  "note": ""
+ },
+ "die Oma": {
+  "form": [
+   "Oma"
+  ],
+  "note": ""
+ },
+ "die Ordnung": {
+  "form": [
+   "Ordnung"
+  ],
+  "note": ""
+ },
+ "die Papiere": {
+  "form": [
+   "Papiere"
+  ],
+  "note": ""
+ },
+ "die Partnerin": {
+  "form": [
+   "Partnerin"
+  ],
+  "note": ""
+ },
+ "die Party": {
+  "form": [
+   "Die",
+   "Party"
+  ],
+  "note": ""
+ },
+ "die Pause": {
+  "form": [
+   "Pause"
+  ],
+  "note": ""
+ },
+ "die Polizei": {
+  "form": [
+   "Die",
+   "Polizei"
+  ],
+  "note": ""
+ },
+ "die Pommes frites": {
+  "form": [
+   "Pommes",
+   "frites"
+  ],
+  "note": "Pommes frites 是固定说法（薯条），口语常只说 Pommes。"
+ },
+ "die Post": {
+  "form": [
+   "Post"
+  ],
+  "note": ""
+ },
+ "die Postleitzahl": {
+  "form": [
+   "Postleitzahl"
+  ],
+  "note": ""
+ },
+ "die Praxis": {
+  "form": [
+   "Die",
+   "Praxis"
+  ],
+  "note": ""
+ },
+ "die Prüfung": {
+  "form": [
+   "Die",
+   "Prüfung"
+  ],
+  "note": ""
+ },
+ "die Rechnung": {
+  "form": [
+   "Die",
+   "Rechnung"
+  ],
+  "note": ""
+ },
+ "die Reise": {
+  "form": [
+   "Die",
+   "Reise"
+  ],
+  "note": ""
+ },
+ "die Reparatur": {
+  "form": [
+   "Die",
+   "Reparatur"
+  ],
+  "note": ""
+ },
+ "die Rezeption": {
+  "form": [
+   "Die",
+   "Rezeption"
+  ],
+  "note": ""
+ },
+ "die S-Bahn": {
+  "form": [
+   "S-Bahn"
+  ],
+  "note": ""
+ },
+ "die Schule": {
+  "form": [
+   "Die",
+   "Schule"
+  ],
+  "note": ""
+ },
+ "die Schwester": {
+  "form": [
+   "Schwester"
+  ],
+  "note": ""
+ },
+ "die Sonne": {
+  "form": [
+   "Die",
+   "Sonne"
+  ],
+  "note": ""
+ },
+ "die Speisekarte": {
+  "form": [
+   "die",
+   "Speisekarte"
+  ],
+  "note": ""
+ },
+ "die Sprache": {
+  "form": [
+   "Sprache"
+  ],
+  "note": ""
+ },
+ "die Stadt": {
+  "form": [
+   "Stadt"
+  ],
+  "note": ""
+ },
+ "die Stelle": {
+  "form": [
+   "Stelle"
+  ],
+  "note": ""
+ },
+ "die Straße": {
+  "form": [
+   "Die",
+   "Straße"
+  ],
+  "note": ""
+ },
+ "die Straßenbahn": {
+  "form": [
+   "Die",
+   "Straßenbahn"
+  ],
+  "note": ""
+ },
+ "die Stunde": {
+  "form": [
+   "Stunde"
+  ],
+  "note": ""
+ },
+ "die Tasche": {
+  "form": [
+   "Tasche"
+  ],
+  "note": ""
+ },
+ "die Tochter": {
+  "form": [
+   "Tochter"
+  ],
+  "note": ""
+ },
+ "die Toilette": {
+  "form": [
+   "Die",
+   "Toilette"
+  ],
+  "note": ""
+ },
+ "die Tomate": {
+  "form": [
+   "Tomate"
+  ],
+  "note": ""
+ },
+ "die Treppe": {
+  "form": [
+   "Die",
+   "Treppe"
+  ],
+  "note": ""
+ },
+ "die Uhr": {
+  "form": [
+   "Uhr"
+  ],
+  "note": ""
+ },
+ "die Unterschrift": {
+  "form": [
+   "Unterschrift"
+  ],
+  "note": ""
+ },
+ "die Vorwahl": {
+  "form": [
+   "Die",
+   "Vorwahl"
+  ],
+  "note": ""
+ },
+ "die Wohnung": {
+  "form": [
+   "Wohnung"
+  ],
+  "note": ""
+ },
+ "die Zeit": {
+  "form": [
+   "Zeit"
+  ],
+  "note": ""
+ },
+ "die Zeitung": {
+  "form": [
+   "die",
+   "Zeitung"
+  ],
+  "note": ""
+ },
+ "die Zigarette": {
+  "form": [
+   "Zigaretten"
+  ],
+  "note": "例句里是复数形式：Zigarette → Zigaretten。"
+ },
+ "dies-": {
+  "form": [
+   "Dieses"
+  ],
+  "note": "dies- 要加词尾：dieses Zimmer（这个房间）。"
+ },
+ "dir": {
+  "form": [
+   "dir"
+  ],
+  "note": ""
+ },
+ "dort": {
+  "form": [
+   "dort"
+  ],
+  "note": ""
+ },
+ "dorther": {
+  "form": [
+   "dorther"
+  ],
+  "note": ""
+ },
+ "dorthin": {
+  "form": [
+   "dorthin"
+  ],
+  "note": ""
+ },
+ "draußen": {
+  "form": [
+   "draußen"
+  ],
+  "note": ""
+ },
+ "drucken": {
+  "form": [
+   "drucke"
+  ],
+  "note": "例句里是变位形式：drucken → ich drucke。"
+ },
+ "drücken": {
+  "form": [
+   "drücke"
+  ],
+  "note": "例句里是变位形式：drücken → ich drücke。"
+ },
+ "durch": {
+  "form": [
+   "durch"
+  ],
+  "note": ""
+ },
+ "dürfen": {
+  "conj": "ich darf · du darfst · er/sie darf · wir dürfen · ihr dürft",
+  "form": [
+   "Darf"
+  ],
+  "note": "情态动词变位不规则：dürfen → darf ich …?（我可以……吗？）"
+ },
+ "eilig": {
+  "form": [
+   "eilig"
+  ],
+  "note": ""
+ },
+ "ein": {
+  "form": [
+   "ein"
+  ],
+  "note": ""
+ },
+ "einfach": {
+  "form": [
+   "einfach"
+  ],
+  "note": ""
+ },
+ "einkaufen": {
+  "form": [
+   "kaufe",
+   "ein"
+  ],
+  "note": "可分动词：einkaufen 在句中分开 → kaufe … ein（ein 放句尾）。"
+ },
+ "einladen": {
+  "form": [
+   "lade",
+   "ein"
+  ],
+  "note": "可分动词：einladen 在句中分开 → lade … ein（ein 放句尾）。"
+ },
+ "einmal": {
+  "form": [
+   "einmal"
+  ],
+  "note": ""
+ },
+ "eins": {
+  "form": [
+   "Eins"
+  ],
+  "note": ""
+ },
+ "einsteigen": {
+  "form": [
+   "steige",
+   "ein"
+  ],
+  "note": "可分动词：einsteigen 在句中分开 → steige … ein（ein 放句尾）。"
+ },
+ "empfehlen": {
+  "form": [
+   "empfehle"
+  ],
+  "note": "例句里是变位形式：empfehlen → ich empfehle。"
+ },
+ "enden": {
+  "form": [
+   "endet"
+  ],
+  "note": "例句里是变位形式：enden → endet。"
+ },
+ "entschuldigen": {
+  "form": [
+   "Entschuldigen"
+  ],
+  "note": ""
+ },
+ "er": {
+  "form": [
+   "Er"
+  ],
+  "note": ""
+ },
+ "erklären": {
+  "form": [
+   "erklärt"
+  ],
+  "note": "例句里是变位形式：erklären → erklärt。"
+ },
+ "erlauben": {
+  "form": [
+   "erlaubt"
+  ],
+  "note": "例句里是变位形式：erlauben → erlaubt。"
+ },
+ "erzählen": {
+  "form": [
+   "erzähle"
+  ],
+  "note": "例句里是变位形式：erzählen → ich erzähle。"
+ },
+ "es": {
+  "form": [
+   "Es"
+  ],
+  "note": ""
+ },
+ "essen": {
+  "form": [
+   "esse"
+  ],
+  "note": "例句里是变位形式：essen → ich esse。"
+ },
+ "euer": {
+  "form": [
+   "euer"
+  ],
+  "note": ""
+ },
+ "fahren": {
+  "form": [
+   "fahre"
+  ],
+  "note": "例句里是变位形式：fahren → ich fahre。"
+ },
+ "falsch": {
+  "form": [
+   "falsch"
+  ],
+  "note": ""
+ },
+ "fehlen": {
+  "form": [
+   "fehlt"
+  ],
+  "note": "例句里是变位形式：fehlen → fehlt。"
+ },
+ "feiern": {
+  "form": [
+   "feiern"
+  ],
+  "note": ""
+ },
+ "fernsehen": {
+  "form": [
+   "sehe",
+   "fern"
+  ],
+  "note": "可分动词：fernsehen 在句中分开 → sehe … fern（fern 放句尾）。"
+ },
+ "fertig": {
+  "form": [
+   "fertig"
+  ],
+  "note": ""
+ },
+ "finden": {
+  "form": [
+   "finde"
+  ],
+  "note": "例句里是变位形式：finden → ich finde。"
+ },
+ "fliegen": {
+  "form": [
+   "fliegen"
+  ],
+  "note": ""
+ },
+ "fragen": {
+  "form": [
+   "frage"
+  ],
+  "note": "例句里是变位形式：fragen → ich frage。"
+ },
+ "frei": {
+  "form": [
+   "frei"
+  ],
+  "note": ""
+ },
+ "fremd": {
+  "form": [
+   "fremd"
+  ],
+  "note": ""
+ },
+ "früher": {
+  "form": [
+   "Früher"
+  ],
+  "note": ""
+ },
+ "frühstücken": {
+  "form": [
+   "frühstücke"
+  ],
+  "note": "例句里是变位形式：frühstücken → ich frühstücke。"
+ },
+ "für": {
+  "form": [
+   "für"
+  ],
+  "note": ""
+ },
+ "geben": {
+  "form": [
+   "gebe"
+  ],
+  "note": "例句里是变位形式：geben → ich gebe。"
+ },
+ "geboren": {
+  "form": [
+   "geboren"
+  ],
+  "note": ""
+ },
+ "gefallen": {
+  "form": [
+   "gefällt"
+  ],
+  "note": "例句里是变位形式：gefallen → gefällt。"
+ },
+ "gegen": {
+  "form": [
+   "gegen"
+  ],
+  "note": ""
+ },
+ "gehen": {
+  "form": [
+   "gehe"
+  ],
+  "note": "例句里是变位形式：gehen → ich gehe。"
+ },
+ "gehören": {
+  "form": [
+   "gehört"
+  ],
+  "note": "例句里是变位形式：gehören → gehört。"
+ },
+ "gerade": {
+  "form": [
+   "gerade"
+  ],
+  "note": ""
+ },
+ "geradeaus": {
+  "form": [
+   "geradeaus"
+  ],
+  "note": ""
+ },
+ "gern(e)": {
+  "form": [
+   "gern"
+  ],
+  "note": "gern 和 gerne 都可以，意思一样（喜欢做某事）。"
+ },
+ "gestern": {
+  "form": [
+   "Gestern"
+  ],
+  "note": ""
+ },
+ "gestorben": {
+  "form": [
+   "gestorben"
+  ],
+  "note": ""
+ },
+ "gewinnen": {
+  "form": [
+   "gewinnt"
+  ],
+  "note": "例句里是变位形式：gewinnen → Sie gewinnt。"
+ },
+ "geöffnet": {
+  "form": [
+   "geöffnet"
+  ],
+  "note": ""
+ },
+ "glauben": {
+  "form": [
+   "glaube"
+  ],
+  "note": "例句里是变位形式：glauben → ich glaube。"
+ },
+ "gleich": {
+  "form": [
+   "gleich"
+  ],
+  "note": ""
+ },
+ "glücklich": {
+  "form": [
+   "glücklich"
+  ],
+  "note": ""
+ },
+ "gratulieren": {
+  "form": [
+   "gratuliere"
+  ],
+  "note": "例句里是变位形式：gratulieren → ich gratuliere。"
+ },
+ "grillen": {
+  "form": [
+   "grille"
+  ],
+  "note": "例句里是变位形式：grillen → ich grille。"
+ },
+ "groß": {
+  "form": [
+   "groß"
+  ],
+  "note": ""
+ },
+ "gut": {
+  "form": [
+   "gut"
+  ],
+  "note": ""
+ },
+ "gültig": {
+  "form": [
+   "gültig"
+  ],
+  "note": ""
+ },
+ "günstig": {
+  "form": [
+   "günstig"
+  ],
+  "note": ""
+ },
+ "haben": {
+  "conj": "ich habe · du hast · er/sie/es hat · wir haben · ihr habt · sie/Sie haben",
+  "form": [
+   "habe"
+  ],
+  "note": "例句里是变位形式：haben → ich habe。"
+ },
+ "hallo": {
+  "form": [
+   "Hallo"
+  ],
+  "note": ""
+ },
+ "halten": {
+  "form": [
+   "halte"
+  ],
+  "note": "例句里是变位形式：halten → ich halte。"
+ },
+ "heiraten": {
+  "form": [
+   "heiraten"
+  ],
+  "note": ""
+ },
+ "heißen": {
+  "form": [
+   "heiße"
+  ],
+  "note": "例句里是变位形式：heißen → ich heiße。"
+ },
+ "helfen": {
+  "form": [
+   "helfe"
+  ],
+  "note": "例句里是变位形式：helfen → ich helfe。"
+ },
+ "hell": {
+  "form": [
+   "hell"
+  ],
+  "note": ""
+ },
+ "herzlich": {
+  "form": [
+   "Herzlich"
+  ],
+  "note": ""
+ },
+ "heute": {
+  "form": [
+   "Heute"
+  ],
+  "note": ""
+ },
+ "hier": {
+  "form": [
+   "hier"
+  ],
+  "note": ""
+ },
+ "hinten": {
+  "form": [
+   "hinten"
+  ],
+  "note": ""
+ },
+ "hoch": {
+  "form": [
+   "hoch"
+  ],
+  "note": ""
+ },
+ "holen": {
+  "form": [
+   "hole"
+  ],
+  "note": "例句里是变位形式：holen → ich hole。"
+ },
+ "hören": {
+  "form": [
+   "höre"
+  ],
+  "note": "例句里是变位形式：hören → ich höre。"
+ },
+ "ich": {
+  "form": [
+   "Ich"
+  ],
+  "note": ""
+ },
+ "ihr / ihm / ihn": {
+  "form": [
+   "ihn"
+  ],
+  "note": "ihn 是 er 的宾格（他，作宾语）：Ich sehe ihn（我看见他）。ihr=她/你们，ihm=给他。"
+ },
+ "immer": {
+  "form": [
+   "immer"
+  ],
+  "note": ""
+ },
+ "in": {
+  "form": [
+   "in"
+  ],
+  "note": ""
+ },
+ "international": {
+  "form": [
+   "internationales"
+  ],
+  "note": "词尾变化：international → internationales（词尾随名词变）。"
+ },
+ "ja": {
+  "form": [
+   "Ja"
+  ],
+  "note": ""
+ },
+ "jeder": {
+  "form": [
+   "jeden"
+  ],
+  "note": "jeder 要加词尾：jeden Tag（每天），词尾随后面的名词变。"
+ },
+ "jetzt": {
+  "form": [
+   "Jetzt"
+  ],
+  "note": ""
+ },
+ "jung": {
+  "form": [
+   "jung"
+  ],
+  "note": ""
+ },
+ "kaputt": {
+  "form": [
+   "kaputt"
+  ],
+  "note": ""
+ },
+ "kaufen": {
+  "form": [
+   "kaufe"
+  ],
+  "note": "例句里是变位形式：kaufen → ich kaufe。"
+ },
+ "kein": {
+  "form": [
+   "keine"
+  ],
+  "note": "词尾变化：kein → keine（词尾随名词变）。"
+ },
+ "kennen": {
+  "form": [
+   "kenne"
+  ],
+  "note": "例句里是变位形式：kennen → ich kenne。"
+ },
+ "kennenlernen": {
+  "form": [
+   "lerne",
+   "kennen"
+  ],
+  "note": "可分动词：kennenlernen 在句中分开 → ich lerne … kennen（认识）。"
+ },
+ "klar": {
+  "form": [
+   "klar"
+  ],
+  "note": ""
+ },
+ "klein": {
+  "form": [
+   "klein"
+  ],
+  "note": ""
+ },
+ "kochen": {
+  "form": [
+   "Koch"
+  ],
+  "note": "例句里是变位形式：kochen → ich Koch。"
+ },
+ "kommen": {
+  "form": [
+   "komme"
+  ],
+  "note": "例句里是变位形式：kommen → ich komme。"
+ },
+ "kosten": {
+  "form": [
+   "kostet"
+  ],
+  "note": "例句里是变位形式：kosten → kostet。"
+ },
+ "krank": {
+  "form": [
+   "krank"
+  ],
+  "note": ""
+ },
+ "kriegen": {
+  "form": [
+   "kriege"
+  ],
+  "note": "例句里是变位形式：kriegen → ich kriege。"
+ },
+ "kulturell": {
+  "form": [
+   "kulturell"
+  ],
+  "note": ""
+ },
+ "kurz": {
+  "form": [
+   "kurz"
+  ],
+  "note": ""
+ },
+ "können": {
+  "conj": "ich kann · du kannst · er/sie kann · wir können · ihr könnt",
+  "form": [
+   "kann"
+  ],
+  "note": "情态动词变位不规则：können → ich kann（我能/会）。"
+ },
+ "lachen": {
+  "form": [
+   "lache"
+  ],
+  "note": "例句里是变位形式：lachen → ich lache。"
+ },
+ "lang": {
+  "form": [
+   "lang"
+  ],
+  "note": ""
+ },
+ "lange": {
+  "form": [
+   "lange"
+  ],
+  "note": ""
+ },
+ "langsam": {
+  "form": [
+   "langsam"
+  ],
+  "note": ""
+ },
+ "laufen": {
+  "form": [
+   "laufe"
+  ],
+  "note": "例句里是变位形式：laufen → ich laufe。"
+ },
+ "laut": {
+  "form": [
+   "laut"
+  ],
+  "note": ""
+ },
+ "leben": {
+  "form": [
+   "lebe"
+  ],
+  "note": "例句里是变位形式：leben → ich lebe。"
+ },
+ "ledig": {
+  "form": [
+   "ledig"
+  ],
+  "note": ""
+ },
+ "legen": {
+  "form": [
+   "lege"
+  ],
+  "note": "例句里是变位形式：legen → ich lege。"
+ },
+ "leicht": {
+  "form": [
+   "leicht"
+  ],
+  "note": ""
+ },
+ "leider": {
+  "form": [
+   "Leider"
+  ],
+  "note": ""
+ },
+ "leise": {
+  "form": [
+   "leise"
+  ],
+  "note": ""
+ },
+ "lernen": {
+  "form": [
+   "lerne"
+  ],
+  "note": "例句里是变位形式：lernen → ich lerne。"
+ },
+ "lesen": {
+  "form": [
+   "lese"
+  ],
+  "note": "例句里是变位形式：lesen → ich lese。"
+ },
+ "letzt-": {
+  "form": [
+   "Letzte"
+  ],
+  "note": "letzt- 要加词尾：letzte Woche（上周）。"
+ },
+ "lieb-": {
+  "form": [
+   "Liebe"
+  ],
+  "note": "lieb- 要加词尾：Liebe Anna（亲爱的安娜，写信开头）。"
+ },
+ "lieben": {
+  "form": [
+   "liebe"
+  ],
+  "note": "例句里是变位形式：lieben → ich liebe。"
+ },
+ "lieber": {
+  "form": [
+   "lieber"
+  ],
+  "note": ""
+ },
+ "liegen": {
+  "form": [
+   "liege"
+  ],
+  "note": "例句里是变位形式：liegen → ich liege。"
+ },
+ "links": {
+  "form": [
+   "links"
+  ],
+  "note": ""
+ },
+ "lustig": {
+  "form": [
+   "lustig"
+  ],
+  "note": ""
+ },
+ "machen": {
+  "form": [
+   "mache"
+  ],
+  "note": "例句里是变位形式：machen → ich mache。"
+ },
+ "man": {
+  "form": [
+   "man"
+  ],
+  "note": ""
+ },
+ "mehr": {
+  "form": [
+   "mehr"
+  ],
+  "note": ""
+ },
+ "mein": {
+  "form": [
+   "Mein"
+  ],
+  "note": ""
+ },
+ "meist-": {
+  "form": [
+   "meisten"
+  ],
+  "note": "meist- 要加词尾：die meisten Schüler（大多数学生）。"
+ },
+ "mieten": {
+  "form": [
+   "mieten"
+  ],
+  "note": ""
+ },
+ "mit": {
+  "form": [
+   "mit"
+  ],
+  "note": ""
+ },
+ "mitbringen": {
+  "form": [
+   "bringe",
+   "mit"
+  ],
+  "note": "可分动词：mitbringen 在句中分开 → bringe … mit（mit 放句尾）。"
+ },
+ "mitkommen": {
+  "form": [
+   "komme",
+   "mit"
+  ],
+  "note": "可分动词：mitkommen 在句中分开 → komme … mit（mit 放句尾）。"
+ },
+ "mitmachen": {
+  "form": [
+   "mache",
+   "mit"
+  ],
+  "note": "可分动词：mitmachen 在句中分开 → mache … mit（mit 放句尾）。"
+ },
+ "mitnehmen": {
+  "form": [
+   "nehme",
+   "mit"
+  ],
+  "note": "可分动词：mitnehmen 在句中分开 → nehme … mit（mit 放句尾）。"
+ },
+ "morgen": {
+  "form": [
+   "Morgen"
+  ],
+  "note": ""
+ },
+ "männlich": {
+  "form": [
+   "männlich"
+  ],
+  "note": ""
+ },
+ "möchten": {
+  "conj": "ich möchte · du möchtest · er/sie möchte · wir möchten",
+  "form": [
+   "möchte"
+  ],
+  "note": "情态动词变位：möchten → ich möchte。"
+ },
+ "mögen": {
+  "conj": "ich mag · du magst · er/sie mag · wir mögen · ihr mögt",
+  "form": [
+   "mag"
+  ],
+  "note": "变位不规则：mögen → ich mag（我喜欢）。"
+ },
+ "möglich": {
+  "form": [
+   "möglich"
+  ],
+  "note": ""
+ },
+ "müde": {
+  "form": [
+   "müde"
+  ],
+  "note": ""
+ },
+ "müssen": {
+  "conj": "ich muss · du musst · er/sie muss · wir müssen · ihr müsst",
+  "form": [
+   "muss"
+  ],
+  "note": "情态动词变位不规则：müssen → ich muss（我必须）。"
+ },
+ "nach": {
+  "form": [
+   "nach"
+  ],
+  "note": ""
+ },
+ "nehmen": {
+  "form": [
+   "nehme"
+  ],
+  "note": "例句里是变位形式：nehmen → ich nehme。"
+ },
+ "nein": {
+  "form": [
+   "Nein"
+  ],
+  "note": ""
+ },
+ "neu": {
+  "form": [
+   "neue"
+  ],
+  "note": "词尾变化：neu → neue（词尾随名词变）。"
+ },
+ "nicht": {
+  "form": [
+   "nicht"
+  ],
+  "note": ""
+ },
+ "nichts": {
+  "form": [
+   "nichts"
+  ],
+  "note": ""
+ },
+ "nie": {
+  "form": [
+   "nie"
+  ],
+  "note": ""
+ },
+ "noch": {
+  "form": [
+   "noch"
+  ],
+  "note": ""
+ },
+ "normal": {
+  "form": [
+   "normal"
+  ],
+  "note": ""
+ },
+ "nur": {
+  "form": [
+   "nur"
+  ],
+  "note": ""
+ },
+ "nächst-": {
+  "form": [
+   "Nächste"
+  ],
+  "note": "nächst- 要加词尾：nächste Woche（下周）。"
+ },
+ "oben": {
+  "form": [
+   "oben"
+  ],
+  "note": ""
+ },
+ "oder": {
+  "form": [
+   "oder"
+  ],
+  "note": ""
+ },
+ "oft": {
+  "form": [
+   "oft"
+  ],
+  "note": ""
+ },
+ "ohne": {
+  "form": [
+   "ohne"
+  ],
+  "note": ""
+ },
+ "pünktlich": {
+  "form": [
+   "pünktlich"
+  ],
+  "note": ""
+ },
+ "rauchen": {
+  "form": [
+   "rauchen"
+  ],
+  "note": ""
+ },
+ "rechts": {
+  "form": [
+   "rechts"
+  ],
+  "note": ""
+ },
+ "regnen": {
+  "form": [
+   "regnet"
+  ],
+  "note": "例句里是变位形式：regnen → es regnet。"
+ },
+ "reisen": {
+  "form": [
+   "reisen"
+  ],
+  "note": ""
+ },
+ "reparieren": {
+  "form": [
+   "repariert"
+  ],
+  "note": "例句里是变位形式：reparieren → er repariert。"
+ },
+ "richtig": {
+  "form": [
+   "richtig"
+  ],
+  "note": ""
+ },
+ "riechen": {
+  "form": [
+   "riecht"
+  ],
+  "note": "例句里是变位形式：riechen → riecht。"
+ },
+ "ruhig": {
+  "form": [
+   "ruhig"
+  ],
+  "note": ""
+ },
+ "sagen": {
+  "form": [
+   "sage"
+  ],
+  "note": "例句里是变位形式：sagen → ich sage。"
+ },
+ "schicken": {
+  "form": [
+   "schicke"
+  ],
+  "note": "例句里是变位形式：schicken → ich schicke。"
+ },
+ "schlafen": {
+  "form": [
+   "schlafe"
+  ],
+  "note": "例句里是变位形式：schlafen → ich schlafe。"
+ },
+ "schlecht": {
+  "form": [
+   "schlecht"
+  ],
+  "note": ""
+ },
+ "schließen": {
+  "form": [
+   "schließe"
+  ],
+  "note": "例句里是变位形式：schließen → ich schließe。"
+ },
+ "schmecken": {
+  "form": [
+   "schmeckt"
+  ],
+  "note": "例句里是变位形式：schmecken → schmeckt。"
+ },
+ "schnell": {
+  "form": [
+   "schnell"
+  ],
+  "note": ""
+ },
+ "schon": {
+  "form": [
+   "schon"
+  ],
+  "note": ""
+ },
+ "schreiben": {
+  "form": [
+   "schreibe"
+  ],
+  "note": "例句里是变位形式：schreiben → ich schreibe。"
+ },
+ "schwer": {
+  "form": [
+   "schwer"
+  ],
+  "note": ""
+ },
+ "schwimmen": {
+  "form": [
+   "schwimme"
+  ],
+  "note": "例句里是变位形式：schwimmen → ich schwimme。"
+ },
+ "schön": {
+  "form": [
+   "schön"
+  ],
+  "note": ""
+ },
+ "sehen": {
+  "form": [
+   "sehe"
+  ],
+  "note": "例句里是变位形式：sehen → ich sehe。"
+ },
+ "sehr": {
+  "form": [
+   "sehr"
+  ],
+  "note": ""
+ },
+ "sein": {
+  "conj": "ich bin · du bist · er/sie/es ist · wir sind · ihr seid · sie/Sie sind",
+  "form": [
+   "bin"
+  ],
+  "note": "例句里是变位形式：sein → ich bin（我是）。sein 的变位不规则，整组记。"
+ },
+ "seit": {
+  "form": [
+   "Seit"
+  ],
+  "note": ""
+ },
+ "sich": {
+  "form": [
+   "sich"
+  ],
+  "note": ""
+ },
+ "sich duschen": {
+  "form": [
+   "dusche"
+  ],
+  "note": "例句里是变位形式：duschen → ich dusche。反身代词随主语变（mich/dich/sich）。"
+ },
+ "sich freuen": {
+  "form": [
+   "freue"
+  ],
+  "note": "例句里是变位形式：freuen → ich freue。反身代词随主语变（mich/dich/sich）。"
+ },
+ "sich kümmern": {
+  "form": [
+   "kümmert"
+  ],
+  "note": "例句里是变位形式：kümmern → kümmert。反身代词随主语变（mich/dich/sich）。"
+ },
+ "sie": {
+  "form": [
+   "Sie"
+  ],
+  "note": "句首大写 Sie，这里是「她」（动词 kommt 是单数）；小写 sie 也是「他们」，大写 Sie 是「您」，靠动词分。"
+ },
+ "sitzen": {
+  "form": [
+   "sitze"
+  ],
+  "note": "例句里是变位形式：sitzen → ich sitze。"
+ },
+ "so": {
+  "form": [
+   "So"
+  ],
+  "note": ""
+ },
+ "sofort": {
+  "form": [
+   "sofort"
+  ],
+  "note": ""
+ },
+ "sollen": {
+  "conj": "ich soll · du sollst · er/sie soll · wir sollen · ihr sollt",
+  "form": [
+   "soll"
+  ],
+  "note": "情态动词变位：sollen → ich soll。"
+ },
+ "spielen": {
+  "form": [
+   "spielen"
+  ],
+  "note": ""
+ },
+ "sprechen": {
+  "form": [
+   "spreche"
+  ],
+  "note": "例句里是变位形式：sprechen → ich spreche。"
+ },
+ "spät": {
+  "form": [
+   "spät"
+  ],
+  "note": ""
+ },
+ "stehen": {
+  "form": [
+   "stehe"
+  ],
+  "note": "例句里是变位形式：stehen → ich stehe。"
+ },
+ "stellen": {
+  "form": [
+   "stelle"
+  ],
+  "note": "例句里是变位形式：stellen → ich stelle。"
+ },
+ "studieren": {
+  "form": [
+   "studiert"
+  ],
+  "note": "例句里是变位形式：studieren → studiert。"
+ },
+ "suchen": {
+  "form": [
+   "suche"
+  ],
+  "note": "例句里是变位形式：suchen → ich suche。"
+ },
+ "tanzen": {
+  "form": [
+   "tanzen"
+  ],
+  "note": ""
+ },
+ "telefonieren": {
+  "form": [
+   "telefoniere"
+  ],
+  "note": "例句里是变位形式：telefonieren → ich telefoniere。"
+ },
+ "teuer": {
+  "form": [
+   "teuer"
+  ],
+  "note": ""
+ },
+ "tot": {
+  "form": [
+   "tot"
+  ],
+  "note": ""
+ },
+ "trinken": {
+  "form": [
+   "trinke"
+  ],
+  "note": "例句里是变位形式：trinken → ich trinke。"
+ },
+ "tschüss": {
+  "form": [
+   "Tschüss"
+  ],
+  "note": ""
+ },
+ "tun": {
+  "form": [
+   "tust"
+  ],
+  "note": "例句里是变位形式：tun → du tust。"
+ },
+ "um": {
+  "form": [
+   "um"
+  ],
+  "note": ""
+ },
+ "umziehen": {
+  "form": [
+   "ziehen",
+   "um"
+  ],
+  "note": "可分动词：umziehen 在句中分开 → ziehen … um（um 放句尾）。"
+ },
+ "und": {
+  "form": [
+   "und"
+  ],
+  "note": ""
+ },
+ "unser-": {
+  "form": [
+   "Unser"
+  ],
+  "note": "unser- 是「我们的」，后面跟名词；词尾随名词变（unser Haus / unsere Wohnung）。"
+ },
+ "unten": {
+  "form": [
+   "unten"
+  ],
+  "note": ""
+ },
+ "unter": {
+  "form": [
+   "unter"
+  ],
+  "note": ""
+ },
+ "unterschreiben": {
+  "form": [
+   "unterschreiben"
+  ],
+  "note": ""
+ },
+ "verboten": {
+  "form": [
+   "verboten"
+  ],
+  "note": ""
+ },
+ "verdienen": {
+  "form": [
+   "verdient"
+  ],
+  "note": "例句里是变位形式：verdienen → er verdient。"
+ },
+ "verheiratet": {
+  "form": [
+   "verheiratet"
+  ],
+  "note": ""
+ },
+ "verkaufen": {
+  "form": [
+   "verkaufe"
+  ],
+  "note": "例句里是变位形式：verkaufen → ich verkaufe。"
+ },
+ "vermieten": {
+  "form": [
+   "vermietet"
+  ],
+  "note": "例句里是变位形式：vermieten → vermietet。"
+ },
+ "verstehen": {
+  "form": [
+   "verstehe"
+  ],
+  "note": "例句里是变位形式：verstehen → ich verstehe。"
+ },
+ "viel": {
+  "form": [
+   "viel"
+  ],
+  "note": ""
+ },
+ "vielleicht": {
+  "form": [
+   "Vielleicht"
+  ],
+  "note": ""
+ },
+ "von": {
+  "form": [
+   "von"
+  ],
+  "note": ""
+ },
+ "vor": {
+  "form": [
+   "vor"
+  ],
+  "note": ""
+ },
+ "wann": {
+  "form": [
+   "Wann"
+  ],
+  "note": ""
+ },
+ "warten": {
+  "form": [
+   "warte"
+  ],
+  "note": "例句里是变位形式：warten → ich warte。"
+ },
+ "warum": {
+  "form": [
+   "Warum"
+  ],
+  "note": ""
+ },
+ "was": {
+  "form": [
+   "Was"
+  ],
+  "note": ""
+ },
+ "was für ein": {
+  "form": [
+   "Was",
+   "für",
+   "ein"
+  ],
+  "note": "was für ein 连用问种类：Was für ein Auto …?（什么样的车？）"
+ },
+ "weh tun": {
+  "form": [
+   "tut",
+   "weh"
+  ],
+  "note": "weh tun 在句中分开：Mein Kopf tut weh（我头疼）。"
+ },
+ "weit": {
+  "form": [
+   "weit"
+  ],
+  "note": ""
+ },
+ "weiter": {
+  "form": [
+   "weiter"
+  ],
+  "note": ""
+ },
+ "welch-": {
+  "form": [
+   "Welchen"
+  ],
+  "note": "welch- 要加词尾：welchen Bus（哪路公交车）。"
+ },
+ "wenig": {
+  "form": [
+   "wenig"
+  ],
+  "note": ""
+ },
+ "wer": {
+  "form": [
+   "Wer"
+  ],
+  "note": ""
+ },
+ "werden": {
+  "conj": "ich werde · du wirst · er/sie wird · wir werden · ihr werdet",
+  "form": [
+   "wird"
+  ],
+  "note": "例句里是变位形式：werden → es wird。"
+ },
+ "wichtig": {
+  "form": [
+   "wichtig"
+  ],
+  "note": ""
+ },
+ "wie": {
+  "form": [
+   "Wie"
+  ],
+  "note": ""
+ },
+ "wie viel": {
+  "form": [
+   "Wie",
+   "viel"
+  ],
+  "note": "wie viel 连用问数量/价钱：Wie viel kostet das?（这个多少钱？）"
+ },
+ "wiederholen": {
+  "form": [
+   "wiederhole"
+  ],
+  "note": "例句里是变位形式：wiederholen → ich wiederhole。"
+ },
+ "willkommen": {
+  "form": [
+   "Willkommen"
+  ],
+  "note": ""
+ },
+ "wir": {
+  "form": [
+   "Wir"
+  ],
+  "note": ""
+ },
+ "wissen": {
+  "conj": "ich weiß · du weißt · er/sie weiß · wir wissen · ihr wisst",
+  "form": [
+   "weiß"
+  ],
+  "note": "变位不规则：wissen → ich weiß（我知道）。"
+ },
+ "wo": {
+  "form": [
+   "Wo"
+  ],
+  "note": ""
+ },
+ "woher": {
+  "form": [
+   "Woher"
+  ],
+  "note": ""
+ },
+ "wohin": {
+  "form": [
+   "Wohin"
+  ],
+  "note": ""
+ },
+ "wohnen": {
+  "form": [
+   "wohne"
+  ],
+  "note": "例句里是变位形式：wohnen → ich wohne。"
+ },
+ "wollen": {
+  "conj": "ich will · du willst · er/sie will · wir wollen · ihr wollt",
+  "form": [
+   "will"
+  ],
+  "note": "情态动词变位不规则：wollen → ich will（我想/打算）。"
+ },
+ "wunderbar": {
+  "form": [
+   "wunderbar"
+  ],
+  "note": ""
+ },
+ "zahlen": {
+  "form": [
+   "zahle"
+  ],
+  "note": "例句里是变位形式：zahlen → ich zahle。"
+ },
+ "zu": {
+  "form": [
+   "zum"
+  ],
+  "note": "词尾变化：zu → zum（词尾随名词变）。"
+ },
+ "zufrieden": {
+  "form": [
+   "zufrieden"
+  ],
+  "note": ""
+ },
+ "zum Beispiel": {
+  "form": [
+   "zum",
+   "Beispiel"
+  ],
+  "note": "zum Beispiel 是固定说法（例如），缩写 z. B.。"
+ },
+ "zurück": {
+  "form": [
+   "zurück"
+  ],
+  "note": ""
+ },
+ "zusammen": {
+  "form": [
+   "zusammen"
+  ],
+  "note": ""
+ },
+ "zwischen": {
+  "form": [
+   "zwischen"
+  ],
+  "note": ""
+ },
+ "öffnen": {
+  "form": [
+   "öffne"
+  ],
+  "note": "例句里是变位形式：öffnen → ich öffne。"
+ },
+ "über": {
+  "form": [
+   "über"
+  ],
+  "note": ""
+ },
+ "übernachten": {
+  "form": [
+   "übernachten"
+  ],
+  "note": ""
+ },
+ "überweisen": {
+  "form": [
+   "überweise"
+  ],
+  "note": "例句里是变位形式：überweisen → ich überweise。"
+ }
+}

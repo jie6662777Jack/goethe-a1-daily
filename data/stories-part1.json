@@ -1,0 +1,1181 @@
+[
+ {
+  "day": 1,
+  "title": "第一课：认识新朋友",
+  "scenes": [
+   {
+    "t": "meet",
+    "actors": "🧑‍🍳 👋",
+    "de": "Hallo, ich bin Tom. Mein Name ist Tom.",
+    "zh": "你好，我是杰克。我的名字叫杰克。",
+    "words": [
+     "ich",
+     "sein",
+     "der Name"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "👩‍🏫 🧑‍🍳",
+    "de": "Guten Tag! Sind Sie Tom? Ja, ich bin Tom.",
+    "zh": "您好！您是杰克吗？是的，我是杰克。",
+    "words": [
+     "Sie",
+     "ja"
+    ]
+   },
+   {
+    "t": "meet",
+    "actors": "👩 🧑‍🍳",
+    "de": "Anna ist hier, und sie ist meine Freundin.",
+    "zh": "安娜在这里，她是我的朋友。",
+    "words": [
+     "und",
+     "sie",
+     "die Freundin"
+    ]
+   },
+   {
+    "t": "meet",
+    "actors": "👨 🧑‍🍳",
+    "de": "Herr Braun ist hier, und er ist mein Freund. Er ist ein netter Mann.",
+    "zh": "布劳恩先生在这里，他是我的朋友。他是个友善的男人。",
+    "words": [
+     "er",
+     "der Freund",
+     "der Mann"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "👩‍🏫 🧑‍🍳",
+    "de": "Haben Sie Kinder, Tom? Nein, ich habe kein Kind.",
+    "zh": "杰克，您有孩子吗？不，我没有孩子。",
+    "words": [
+     "haben",
+     "nein",
+     "das Kind"
+    ]
+   },
+   {
+    "t": "home",
+    "actors": "👩 👨 👧",
+    "de": "Frau Klein hat eine Familie. Ihr Mann und ihr Kind sind nett.",
+    "zh": "克莱因女士有一个家庭。她的丈夫和孩子都很友善。",
+    "words": [
+     "die Frau",
+     "die Familie"
+    ]
+   },
+   {
+    "t": "school",
+    "actors": "🧑‍🍳 👩",
+    "de": "Anna und ich, wir lernen Deutsch.",
+    "zh": "安娜和我，我们学习德语。",
+    "words": [
+     "wir"
+    ]
+   },
+   {
+    "t": "negation",
+    "actors": "🧑‍🍳 📖",
+    "de": "Ich spreche nicht gut Deutsch, aber ich lerne.",
+    "zh": "我德语说得不好，但我在学习。",
+    "words": [
+     "nicht"
+    ]
+   },
+   {
+    "t": "drink",
+    "actors": "🧑‍🍳 💧",
+    "de": "Ein Wasser, bitte. Danke schön!",
+    "zh": "请给我一杯水。非常感谢！",
+    "words": [
+     "bitte",
+     "danke"
+    ]
+   },
+   {
+    "t": "wave",
+    "actors": "🧑‍🍳 👋",
+    "de": "Tschüss, Anna! Bis morgen!",
+    "zh": "再见，安娜！明天见！",
+    "words": []
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "title": "上课前的问题",
+  "scenes": [
+   {
+    "t": "clock",
+    "actors": "🧑‍🍳 ⏰",
+    "de": "Heute ist Montag. Es ist acht Uhr.",
+    "zh": "今天是星期一。现在八点。",
+    "words": [
+     "heute",
+     "die Uhr"
+    ]
+   },
+   {
+    "t": "walk",
+    "actors": "🧑‍🍳 🚶",
+    "de": "Ich gehe zum Deutschkurs. Ich komme pünktlich.",
+    "zh": "我去上德语课。我会准时到。",
+    "words": [
+     "gehen",
+     "kommen"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "👩‍🏫 🧑‍🍳",
+    "de": "Wie ist Ihr Familienname, Tom? Mein Familienname ist Just.",
+    "zh": "杰克，您的姓是什么？我的姓是 Just。",
+    "words": [
+     "wie",
+     "der Familienname"
+    ]
+   },
+   {
+    "t": "write",
+    "actors": "🧑‍🍳 📝",
+    "de": "Was ist Ihre Adresse? Meine Adresse ist in Berlin.",
+    "zh": "您的地址是什么？我的地址在科恩韦斯特海姆。",
+    "words": [
+     "was",
+     "die Adresse"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "👩 🧑‍🍳",
+    "de": "Wer ist das? Das ist Anna. Sie spricht Deutsch und Englisch.",
+    "zh": "那是谁？那是安娜。她说德语和英语。",
+    "words": [
+     "wer",
+     "sprechen"
+    ]
+   },
+   {
+    "t": "meet",
+    "actors": "👨 👩",
+    "de": "Anna hat einen Bruder. Ihre Eltern wohnen in Stuttgart.",
+    "zh": "安娜有一个兄弟。她的父母住在斯图加特。",
+    "words": [
+     "der Bruder",
+     "die Eltern"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "🧑‍🍳 👩",
+    "de": "Warum lernst du Deutsch, Anna? Ich mache einen Kurs für die Arbeit.",
+    "zh": "安娜，你为什么学德语？我为工作上一个课程。",
+    "words": [
+     "warum",
+     "machen"
+    ]
+   },
+   {
+    "t": "clock",
+    "actors": "🧑‍🍳 👀",
+    "de": "Ich sehe auf die Uhr. Wir haben wenig Zeit.",
+    "zh": "我看表。我们时间不多了。",
+    "words": [
+     "sehen",
+     "die Zeit"
+    ]
+   },
+   {
+    "t": "clock",
+    "actors": "🧑‍🍳 📅",
+    "de": "Gestern war Sonntag. Morgen ist Dienstag.",
+    "zh": "昨天是星期天。明天是星期二。",
+    "words": [
+     "gestern",
+     "morgen"
+    ]
+   },
+   {
+    "t": "home",
+    "actors": "👨 🏠",
+    "de": "Herr Braun wohnt allein. Wo wohnt er? In Berlin.",
+    "zh": "布劳恩先生一个人住。他住在哪里？在科恩韦斯特海姆。",
+    "words": [
+     "allein",
+     "wo"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "title": "买东西和我的家",
+  "scenes": [
+   {
+    "t": "home",
+    "actors": "🧑‍🍳 🏠",
+    "de": "Ich wohne in Berlin. Meine Wohnung ist klein und hell.",
+    "zh": "我住在科恩韦斯特海姆。我的住房小而明亮。",
+    "words": [
+     "wohnen",
+     "die Wohnung"
+    ]
+   },
+   {
+    "t": "eat",
+    "actors": "🧑‍🍳 🍞 ☕",
+    "de": "Zum Frühstück esse ich Brot und trinke Kaffee.",
+    "zh": "早餐我吃面包，喝咖啡。",
+    "words": [
+     "essen",
+     "das Brot",
+     "trinken",
+     "der Kaffee"
+    ]
+   },
+   {
+    "t": "drink",
+    "actors": "🧑‍🍳 💧",
+    "de": "Ich trinke auch Wasser. Das Wasser ist kalt.",
+    "zh": "我也喝水。水是凉的。",
+    "words": [
+     "das Wasser"
+    ]
+   },
+   {
+    "t": "city",
+    "actors": "🧑‍🍳 🏙️",
+    "de": "Berlin ist eine kleine Stadt. Deutschland ist ein großes Land.",
+    "zh": "科恩韦斯特海姆是一座小城市。德国是一个大国。",
+    "words": [
+     "die Stadt",
+     "das Land"
+    ]
+   },
+   {
+    "t": "station",
+    "actors": "🧑‍🍳 🚆",
+    "de": "Ich fahre mit dem Zug nach Stuttgart. Der Zug ist schnell.",
+    "zh": "我坐火车去斯图加特。火车很快。",
+    "words": [
+     "fahren",
+     "der Zug"
+    ]
+   },
+   {
+    "t": "drive",
+    "actors": "👨 🚗",
+    "de": "Herr Braun fährt mit dem Auto. Das Auto ist blau.",
+    "zh": "布劳恩先生开汽车。汽车是蓝色的。",
+    "words": [
+     "das Auto"
+    ]
+   },
+   {
+    "t": "shop",
+    "actors": "🧑‍🍳 🛒",
+    "de": "Im Supermarkt kaufe ich Brot und Kaffee.",
+    "zh": "我在超市买面包和咖啡。",
+    "words": [
+     "kaufen"
+    ]
+   },
+   {
+    "t": "count",
+    "actors": "🧑‍🍳 💶",
+    "de": "Der Preis ist drei Euro. Ich habe Geld in der Tasche.",
+    "zh": "价格是三欧元。我口袋里有钱。",
+    "words": [
+     "der Preis",
+     "das Geld"
+    ]
+   },
+   {
+    "t": "pay",
+    "actors": "🧑‍🍳 💳",
+    "de": "Ich bezahle an der Kasse. Neben dem Supermarkt ist eine Bank.",
+    "zh": "我在收银台付款。超市旁边有一家银行。",
+    "words": [
+     "bezahlen",
+     "die Bank"
+    ]
+   },
+   {
+    "t": "table",
+    "actors": "🧑‍🍳 🪑",
+    "de": "Mein Zimmer hat einen Tisch. Das Haus ist alt und schön.",
+    "zh": "我的房间有一张桌子。这栋房子又旧又漂亮。",
+    "words": [
+     "das Zimmer",
+     "der Tisch",
+     "das Haus"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "title": "生病的一天",
+  "scenes": [
+   {
+    "t": "school",
+    "actors": "🧑‍🍳 🏫",
+    "de": "Ich lerne Deutsch in der Schule. Die Schule ist in Ludwigsburg.",
+    "zh": "我在学校学德语。学校在路德维希堡。",
+    "words": [
+     "lernen",
+     "die Schule"
+    ]
+   },
+   {
+    "t": "read",
+    "actors": "🧑‍🍳 📖",
+    "de": "Im Kurs lese ich ein Buch und schreibe Wörter.",
+    "zh": "课上我读书，写单词。",
+    "words": [
+     "lesen",
+     "schreiben"
+    ]
+   },
+   {
+    "t": "work",
+    "actors": "🧑‍🍳 🍳",
+    "de": "Ich arbeite als Koch. Ich koche gern.",
+    "zh": "我当厨师工作。我喜欢做饭。",
+    "words": [
+     "arbeiten"
+    ]
+   },
+   {
+    "t": "health",
+    "actors": "🧑‍🍳 🤒",
+    "de": "Heute bin ich krank. Mein Auge tut weh und mein Bein auch.",
+    "zh": "今天我生病了。我的眼睛疼，腿也疼。",
+    "words": [
+     "krank",
+     "das Auge",
+     "das Bein"
+    ]
+   },
+   {
+    "t": "health",
+    "actors": "👨‍⚕️ 🧑‍🍳",
+    "de": "Ich gehe zum Arzt. Der Doktor ist freundlich.",
+    "zh": "我去看医生。医生很友善。",
+    "words": [
+     "der Arzt",
+     "der Doktor"
+    ]
+   },
+   {
+    "t": "phone",
+    "actors": "🧑‍🍳 📱",
+    "de": "Kann ich dich anrufen, Anna? Ja, hier ist meine Nummer.",
+    "zh": "安娜，我可以给你打电话吗？可以，这是我的号码。",
+    "words": [
+     "anrufen",
+     "die Nummer"
+    ]
+   },
+   {
+    "t": "phone",
+    "actors": "☎️ 🧑‍🍳",
+    "de": "Das Telefon klingelt. Anna ist am Telefon.",
+    "zh": "电话响了。安娜在电话里。",
+    "words": [
+     "das Telefon"
+    ]
+   },
+   {
+    "t": "join",
+    "actors": "🧑‍🍳 📝",
+    "de": "Ich möchte mich für den Sport anmelden. Ich muss ein Formular ausfüllen.",
+    "zh": "我想报名参加体育活动。我必须填一张表格。",
+    "words": [
+     "(sich) anmelden",
+     "der Sport",
+     "ausfüllen"
+    ]
+   },
+   {
+    "t": "party",
+    "actors": "👩 🧑‍🍳 🎬",
+    "de": "Anna möchte mich einladen. Wir sehen einen Film im Kino.",
+    "zh": "安娜想邀请我。我们在电影院看一部电影。",
+    "words": [
+     "einladen",
+     "der Film",
+     "das Kino"
+    ]
+   },
+   {
+    "t": "sport",
+    "actors": "🧑‍🍳 ⚽",
+    "de": "Am Wochenende spiele ich Fußball. Sport ist gesund.",
+    "zh": "周末我踢足球。运动有益健康。",
+    "words": [
+     "spielen"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "title": "公园里下雨了",
+  "scenes": [
+   {
+    "t": "sun",
+    "actors": "🧑‍🍳 ☀️",
+    "de": "Hallo! Das Wetter ist heute gut. Die Sonne scheint.",
+    "zh": "你好！今天天气好。太阳照耀着。",
+    "words": [
+     "hallo",
+     "das Wetter",
+     "gut",
+     "die Sonne"
+    ]
+   },
+   {
+    "t": "nature",
+    "actors": "🌳 🌸",
+    "de": "Im Park ist ein großer Baum. Eine kleine Blume ist rot.",
+    "zh": "公园里有一棵大树。一朵小花是红色的。",
+    "words": [
+     "groß",
+     "der Baum",
+     "klein",
+     "die Blume"
+    ]
+   },
+   {
+    "t": "rain",
+    "actors": "🧑‍🍳 🌧️",
+    "de": "Oh nein, der Regen kommt! Das Wetter ist jetzt schlecht.",
+    "zh": "哦不，下雨了！现在天气不好。",
+    "words": [
+     "der Regen",
+     "schlecht"
+    ]
+   },
+   {
+    "t": "meet",
+    "actors": "👨 🐶 🧑‍🍳",
+    "de": "Das ist Herr Braun mit seinem Hund. Der Hund ist neu in der Familie.",
+    "zh": "这是布劳恩先生和他的狗。这只狗是家里新来的。",
+    "words": [
+     "der Herr",
+     "der Hund",
+     "neu"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "🧑‍🍳 👨",
+    "de": "Entschuldigung, wie heißen Sie? Ich heiße Braun.",
+    "zh": "对不起，您叫什么名字？我叫布劳恩。",
+    "words": [
+     "die Entschuldigung",
+     "heißen"
+    ]
+   },
+   {
+    "t": "phone",
+    "actors": "🧑‍🍳 📱",
+    "de": "Mein Handy ist neu. Ich sehe das Wetter im Internet.",
+    "zh": "我的手机是新的。我在网上看天气。",
+    "words": [
+     "das Handy",
+     "das Internet"
+    ]
+   },
+   {
+    "t": "point",
+    "actors": "🚲 🧑‍🍳",
+    "de": "Achtung! Ein Fahrrad kommt schnell.",
+    "zh": "小心！一辆自行车很快地过来了。",
+    "words": [
+     "Achtung"
+    ]
+   },
+   {
+    "t": "party",
+    "actors": "👩 🎂 🧑‍🍳",
+    "de": "Anna hat heute Geburtstag. Alles Gute zum Geburtstag, Anna!",
+    "zh": "安娜今天生日。安娜，生日快乐！",
+    "words": [
+     "der Geburtstag"
+    ]
+   },
+   {
+    "t": "happy",
+    "actors": "👩 🧑‍🍳",
+    "de": "Anna ist ein freundlicher Mensch. Sie lacht viel.",
+    "zh": "安娜是个友善的人。她经常笑。",
+    "words": [
+     "der Mensch"
+    ]
+   },
+   {
+    "t": "walk",
+    "actors": "🧑‍🍳 🌤️",
+    "de": "Die Sonne ist wieder da. Ich gehe nach Hause.",
+    "zh": "太阳又出来了。我回家去。",
+    "words": []
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "title": "早起去面包房",
+  "scenes": [
+   {
+    "t": "sleep",
+    "actors": "🧑‍🍳 😴",
+    "de": "Ich muss um sechs Uhr aufstehen. Jetzt schlafe ich noch.",
+    "zh": "我必须六点起床。现在我还在睡觉。",
+    "words": [
+     "aufstehen",
+     "jetzt",
+     "schlafen"
+    ]
+   },
+   {
+    "t": "eat",
+    "actors": "🧑‍🍳 🍎",
+    "de": "Ich frühstücke zu Hause. Ich esse einen Apfel.",
+    "zh": "我在家吃早餐。我吃一个苹果。",
+    "words": [
+     "frühstücken",
+     "der Apfel"
+    ]
+   },
+   {
+    "t": "run",
+    "actors": "🧑‍🍳 🏃",
+    "de": "Ich laufe oft zum Kurs. Ich laufe sehr schnell.",
+    "zh": "我经常跑着去上课。我跑得很快。",
+    "words": [
+     "laufen",
+     "oft",
+     "sehr"
+    ]
+   },
+   {
+    "t": "shop",
+    "actors": "🧑‍🍳 🥐",
+    "de": "Hier ist die Bäckerei. Ich bestelle ein Brötchen.",
+    "zh": "这里是面包房。我点一个小面包。",
+    "words": [
+     "hier",
+     "die Bäckerei",
+     "bestellen",
+     "das Brötchen"
+    ]
+   },
+   {
+    "t": "count",
+    "actors": "🥐 🥐",
+    "de": "Ein Brötchen ist wenig. Ich möchte mehr, bitte: zwei Brötchen.",
+    "zh": "一个小面包太少了。请再给我多一点：两个小面包。",
+    "words": [
+     "wenig",
+     "mehr"
+    ]
+   },
+   {
+    "t": "eat",
+    "actors": "🧑‍🍳 🥐",
+    "de": "Ich esse viel zum Frühstück. Das Brötchen ist sehr gut.",
+    "zh": "我早餐吃很多。小面包很好吃。",
+    "words": [
+     "viel"
+    ]
+   },
+   {
+    "t": "listen",
+    "actors": "🧑‍🍳 🎧",
+    "de": "Im Kurs höre ich Deutsch. Ich kann schon viel verstehen.",
+    "zh": "课上我听德语。我已经能听懂很多了。",
+    "words": [
+     "hören",
+     "können"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "👩 ⏰",
+    "de": "Wann beginnt der Kurs? Der Kurs beginnt immer um neun Uhr.",
+    "zh": "课程什么时候开始？课程总是九点开始。",
+    "words": [
+     "wann",
+     "immer"
+    ]
+   },
+   {
+    "t": "negation",
+    "actors": "🧑‍🍳 ☕",
+    "de": "Ich trinke nie Kaffee am Abend. Ich schlafe dann gut.",
+    "zh": "我晚上从不喝咖啡。这样我睡得好。",
+    "words": [
+     "nie"
+    ]
+   },
+   {
+    "t": "clock",
+    "actors": "🧑‍🍳 🏫",
+    "de": "Jetzt ist es neun Uhr. Der Kurs beginnt hier.",
+    "zh": "现在九点了。课程在这里开始。",
+    "words": []
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "title": "买夹克",
+  "scenes": [
+   {
+    "t": "buy",
+    "actors": "🧑‍🍳 🛍️",
+    "de": "Ich gehe einkaufen. Ich brauche eine neue Jacke.",
+    "zh": "我去购物。我需要一件新夹克。",
+    "words": [
+     "einkaufen",
+     "die Jacke"
+    ]
+   },
+   {
+    "t": "shop",
+    "actors": "🧑‍🍳 🏬",
+    "de": "Das Geschäft ist groß. Viele Jacken sind hier.",
+    "zh": "这家商店很大。这里有很多夹克。",
+    "words": [
+     "das Geschäft"
+    ]
+   },
+   {
+    "t": "clothes",
+    "actors": "🧑‍🍳 🧥",
+    "de": "Welche Größe haben Sie? Größe M, bitte. Die Jacke ist günstig.",
+    "zh": "您穿什么尺码？请给我 M 码。这件夹克很便宜。",
+    "words": [
+     "die Größe",
+     "günstig"
+    ]
+   },
+   {
+    "t": "direction",
+    "actors": "🧑‍🍳 🚌",
+    "de": "Ich fahre mit dem Bus zum Bahnhof. Der Bus hält an der Straße.",
+    "zh": "我坐公交车去火车站。公交车停在街道边。",
+    "words": [
+     "der Bus",
+     "der Bahnhof",
+     "die Straße"
+    ]
+   },
+   {
+    "t": "direction",
+    "actors": "🧑‍🍳 🧭",
+    "de": "Der Bahnhof ist rechts. Das Geschäft ist links.",
+    "zh": "火车站在右边。商店在左边。",
+    "words": [
+     "rechts",
+     "links"
+    ]
+   },
+   {
+    "t": "home",
+    "actors": "🧑‍🍳 🛏️",
+    "de": "Zu Hause ist mein Bett oben. Die Küche ist unten.",
+    "zh": "在家里，我的床在楼上。厨房在楼下。",
+    "words": [
+     "das Bett",
+     "oben",
+     "die Küche",
+     "unten"
+    ]
+   },
+   {
+    "t": "wash",
+    "actors": "🧑‍🍳 🚿",
+    "de": "Das Bad ist neben der Küche. Ich wasche mich im Bad.",
+    "zh": "浴室在厨房旁边。我在浴室洗漱。",
+    "words": [
+     "das Bad"
+    ]
+   },
+   {
+    "t": "work",
+    "actors": "🧑‍🍳 🍳",
+    "de": "Mein Beruf ist Koch. Die Arbeit in der Küche macht Spaß.",
+    "zh": "我的职业是厨师。在厨房工作很有趣。",
+    "words": [
+     "der Beruf",
+     "die Arbeit"
+    ]
+   },
+   {
+    "t": "read",
+    "actors": "🧑‍🍳 📖",
+    "de": "Deutsch ist eine neue Sprache für mich. Ich lese ein Buch auf Deutsch.",
+    "zh": "德语对我来说是一门新语言。我读一本德语书。",
+    "words": [
+     "die Sprache",
+     "das Buch"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "👩‍🏫 🧑‍🍳",
+    "de": "Was bedeutet 'günstig', Frau Klein? Es bedeutet: nicht teuer.",
+    "zh": "克莱因女士，'günstig' 是什么意思？它的意思是：不贵。",
+    "words": [
+     "bedeuten"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "title": "生病在家，想去旅行",
+  "scenes": [
+   {
+    "t": "health",
+    "actors": "🧑‍🍳 🤒",
+    "de": "Ich bin müde und habe Fieber. Mein Kopf tut weh.",
+    "zh": "我很累，还发烧。我的头疼。",
+    "words": [
+     "müde",
+     "das Fieber",
+     "der Kopf"
+    ]
+   },
+   {
+    "t": "body",
+    "actors": "🧑‍🍳 ✋",
+    "de": "Meine Hand ist heiß. Ich habe 38 Grad Fieber.",
+    "zh": "我的手很烫。我发烧 38 度。",
+    "words": [
+     "die Hand",
+     "der Grad"
+    ]
+   },
+   {
+    "t": "eat",
+    "actors": "🧑‍🍳 🍲",
+    "de": "Ich habe Hunger. Ich esse eine Suppe.",
+    "zh": "我饿了。我喝一碗汤。",
+    "words": [
+     "der Hunger"
+    ]
+   },
+   {
+    "t": "computer",
+    "actors": "🧑‍🍳 💻",
+    "de": "Ich schreibe eine E-Mail an die Schule. Ich brauche Hilfe.",
+    "zh": "我给学校写一封电子邮件。我需要帮助。",
+    "words": [
+     "die E-Mail",
+     "die Hilfe"
+    ]
+   },
+   {
+    "t": "letter",
+    "actors": "🧑‍🍳 📄",
+    "de": "Mein Ausweis liegt auf dem Tisch. Daneben ist ein Formular.",
+    "zh": "我的证件在桌子上。旁边有一张表格。",
+    "words": [
+     "der Ausweis",
+     "das Formular"
+    ]
+   },
+   {
+    "t": "rain",
+    "actors": "🧑‍🍳 🌧️",
+    "de": "Draußen regnet es. Ich bleibe zu Hause.",
+    "zh": "外面在下雨。我待在家里。",
+    "words": [
+     "draußen",
+     "regnen"
+    ]
+   },
+   {
+    "t": "photo",
+    "actors": "🧑‍🍳 🖼️",
+    "de": "Ich sehe ein Bild vom Meer. Das Meer ist blau und groß.",
+    "zh": "我看到一张大海的图片。大海又蓝又大。",
+    "words": [
+     "das Bild",
+     "das Meer"
+    ]
+   },
+   {
+    "t": "travel",
+    "actors": "👩 🏖️",
+    "de": "Anna macht Urlaub am Meer. Sie besucht ihre Eltern dort.",
+    "zh": "安娜在海边度假。她在那里拜访她的父母。",
+    "words": [
+     "der Urlaub",
+     "besuchen"
+    ]
+   },
+   {
+    "t": "travel",
+    "actors": "🧑‍🍳 👩 🚌",
+    "de": "Morgen machen wir einen Ausflug. Wir besichtigen ein Schloss.",
+    "zh": "明天我们去短途旅行。我们参观一座城堡。",
+    "words": [
+     "der Ausflug",
+     "besichtigen"
+    ]
+   },
+   {
+    "t": "fire",
+    "actors": "🧑‍🍳 👩 🔥",
+    "de": "An der Information frage ich nach dem Ausflug. Am Abend sitzen wir am Feuer.",
+    "zh": "我在问讯处询问短途旅行的事。晚上我们坐在火堆旁。",
+    "words": [
+     "die Information",
+     "das Feuer"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "title": "自我介绍",
+  "scenes": [
+   {
+    "t": "meet",
+    "actors": "🧑‍🍳 👋",
+    "de": "Hallo, ich möchte mich vorstellen. Ich heiße Tom.",
+    "zh": "你好，我想介绍一下自己。我叫杰克。",
+    "words": [
+     "(sich) vorstellen"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "👩 🧑‍🍳",
+    "de": "Anna ist jung, sie ist 25 Jahre alt.",
+    "zh": "安娜很年轻，她 25 岁。",
+    "words": [
+     "jung",
+     "alt"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "👩‍🏫 🧑‍🍳",
+    "de": "Frau Klein fragt nach dem Alter. Das Alter ist nicht wichtig.",
+    "zh": "克莱因女士问年龄。年龄不重要。",
+    "words": [
+     "das Alter",
+     "wichtig"
+    ]
+   },
+   {
+    "t": "happy",
+    "actors": "🧑‍🍳 👩",
+    "de": "Wir lernen zusammen Deutsch. Der Kurs ist schön.",
+    "zh": "我们一起学德语。这个课程很好。",
+    "words": [
+     "zusammen",
+     "schön"
+    ]
+   },
+   {
+    "t": "home",
+    "actors": "👩 👨",
+    "de": "Annas Mutter und ihr Vater wohnen in Stuttgart. Sie sind nett.",
+    "zh": "安娜的妈妈和爸爸住在斯图加特。他们很友善。",
+    "words": [
+     "die Mutter",
+     "der Vater"
+    ]
+   },
+   {
+    "t": "school",
+    "actors": "🧑‍🍳 🌍",
+    "de": "Viele Ausländer lernen hier Deutsch. Ich lerne auch Deutsch.",
+    "zh": "很多外国人在这里学德语。我也学德语。",
+    "words": [
+     "der Ausländer",
+     "auch"
+    ]
+   },
+   {
+    "t": "happy",
+    "actors": "🧑‍🍳 ✅",
+    "de": "Meine Antwort ist richtig. Ich kann schon viel Deutsch.",
+    "zh": "我的回答是对的。我已经会很多德语了。",
+    "words": [
+     "richtig",
+     "schon"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "🧑‍🍳 📖",
+    "de": "Ich spreche nur ein bisschen Deutsch. Ich lerne noch jeden Tag.",
+    "zh": "我只会说一点德语。我还在每天学习。",
+    "words": [
+     "nur",
+     "noch"
+    ]
+   },
+   {
+    "t": "give",
+    "actors": "🧑‍🍳 🍎",
+    "de": "Ich habe eine Bitte: ein Kilo Äpfel, bitte.",
+    "zh": "我有一个请求：请给我一公斤苹果。",
+    "words": [
+     "die Bitte"
+    ]
+   },
+   {
+    "t": "count",
+    "actors": "🧑‍🍳 ⚖️",
+    "de": "Das Gewicht ist genau ein Kilo. Vielen Dank!",
+    "zh": "重量正好一公斤。非常感谢！",
+    "words": [
+     "das Gewicht",
+     "der Dank"
+    ]
+   },
+   {
+    "t": "wave",
+    "actors": "🧑‍🍳 👋",
+    "de": "Darf ich gehen, Frau Klein? Ja, tschüss, Tom!",
+    "zh": "克莱因女士，我可以走了吗？可以，再见，杰克！",
+    "words": [
+     "dürfen",
+     "tschüss"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "title": "咖啡馆早餐",
+  "scenes": [
+   {
+    "t": "eat",
+    "actors": "🧑‍🍳 ☕",
+    "de": "Ich möchte frühstücken. Ich gehe in ein Café.",
+    "zh": "我想吃早餐。我去一家咖啡馆。",
+    "words": [
+     "möchten",
+     "das Café"
+    ]
+   },
+   {
+    "t": "table",
+    "actors": "🧑‍🍳 🍳",
+    "de": "Zum Frühstück esse ich ein Ei. Das Essen ist lecker.",
+    "zh": "早餐我吃一个鸡蛋。饭菜很好吃。",
+    "words": [
+     "das Frühstück",
+     "das Ei",
+     "das Essen"
+    ]
+   },
+   {
+    "t": "drink",
+    "actors": "🧑‍🍳 💧",
+    "de": "Ich habe Durst. Ich möchte Wasser trinken.",
+    "zh": "我口渴。我想喝水。",
+    "words": [
+     "der Durst"
+    ]
+   },
+   {
+    "t": "read",
+    "actors": "🧑‍🍳 📋",
+    "de": "Ich lese die Karte. Ich weiß nicht: Was kostet das Ei?",
+    "zh": "我看菜单。我不知道：鸡蛋多少钱？",
+    "words": [
+     "die Karte",
+     "wissen",
+     "kosten"
+    ]
+   },
+   {
+    "t": "speak",
+    "actors": "🧑‍🍳 👩",
+    "de": "Kennst du dieses Café, Anna? Ja, ich kenne es gut.",
+    "zh": "安娜，你认识这家咖啡馆吗？认识，我很熟悉它。",
+    "words": [
+     "kennen"
+    ]
+   },
+   {
+    "t": "clock",
+    "actors": "🧑‍🍳 ⏰",
+    "de": "Ich muss bald gehen. Der Kurs beginnt gleich.",
+    "zh": "我必须很快走了。课程马上开始。",
+    "words": [
+     "müssen",
+     "bald",
+     "gleich"
+    ]
+   },
+   {
+    "t": "sit",
+    "actors": "🧑‍🍳 ☕",
+    "de": "Ich will noch lange bleiben, aber ich muss gehen.",
+    "zh": "我想再待很久，但我必须走了。",
+    "words": [
+     "wollen",
+     "lange"
+    ]
+   },
+   {
+    "t": "pay",
+    "actors": "🧑‍🍳 🧾",
+    "de": "Die Rechnung, bitte. Ich bezahle an der Kasse.",
+    "zh": "请给我账单。我在收银台付款。",
+    "words": [
+     "die Rechnung",
+     "die Kasse"
+    ]
+   },
+   {
+    "t": "shop",
+    "actors": "🧑‍🍳 🏪",
+    "de": "Dann gehe ich in einen Laden. Ich kaufe Brot für morgen.",
+    "zh": "然后我去一家商店。我买明天的面包。",
+    "words": [
+     "dann",
+     "der Laden"
+    ]
+   },
+   {
+    "t": "write",
+    "actors": "🧑‍🍳 📅",
+    "de": "Ich schreibe das Datum ins Heft. Morgen ist der Kurs wieder.",
+    "zh": "我把日期写在本子上。明天又有课了。",
+    "words": [
+     "das Datum"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 11,
+  "title": "住酒店的一天",
+  "scenes": [
+   {
+    "t": "station",
+    "actors": "🧑‍🍳 🚆",
+    "de": "Der Zug fährt bald ab. Er muss pünktlich abfahren.",
+    "zh": "火车很快出发。它必须准时出发。",
+    "words": [
+     "abfahren"
+    ]
+   },
+   {
+    "t": "station",
+    "actors": "🧑‍🍳 🏨",
+    "de": "Ich komme in Freiburg an. Ich möchte um zehn Uhr ankommen.",
+    "zh": "我到达弗赖堡。我想十点到达。",
+    "words": [
+     "ankommen"
+    ]
+   },
+   {
+    "t": "direction",
+    "actors": "🧑‍🍳 🧭",
+    "de": "Das Hotel ist dort. Ich gehe geradeaus.",
+    "zh": "酒店在那里。我一直往前走。",
+    "words": [
+     "dort",
+     "geradeaus"
+    ]
+   },
+   {
+    "t": "door",
+    "actors": "🧑‍🍳 🚪",
+    "de": "Der Eingang ist hier. Der Ausgang ist dort drüben.",
+    "zh": "入口在这里。出口在那边。",
+    "words": [
+     "der Eingang",
+     "der Ausgang"
+    ]
+   },
+   {
+    "t": "hotel",
+    "actors": "🧑‍🍳 🛏️",
+    "de": "Ich möchte ein Einzelzimmer. Anna möchte ein Doppelzimmer mit ihrer Freundin.",
+    "zh": "我想要一间单人间。安娜想和她的朋友住一间双人间。",
+    "words": [
+     "das Einzelzimmer",
+     "das Doppelzimmer"
+    ]
+   },
+   {
+    "t": "wash",
+    "actors": "🧑‍🍳 🚿",
+    "de": "Die Dusche ist im Bad. Ich dusche mich.",
+    "zh": "淋浴间在浴室里。我冲个澡。",
+    "words": [
+     "die Dusche"
+    ]
+   },
+   {
+    "t": "computer",
+    "actors": "🧑‍🍳 💻",
+    "de": "Der Computer an der Rezeption hat einen Fehler. Der Chef hilft.",
+    "zh": "前台的电脑出了错误。老板来帮忙。",
+    "words": [
+     "der Computer",
+     "der Fehler",
+     "der Chef"
+    ]
+   },
+   {
+    "t": "question",
+    "actors": "🧑‍🍳 ❓",
+    "de": "Ich habe eine Frage: Wie buchstabiert man 'Tom'? Ich kann es buchstabieren: J-A-C-K.",
+    "zh": "我有一个问题：'Tom' 怎么拼读？我会拼读：J-A-C-K。",
+    "words": [
+     "die Frage",
+     "buchstabieren"
+    ]
+   },
+   {
+    "t": "body",
+    "actors": "🧑‍🍳 💪",
+    "de": "Nach dem Sport tun mein Arm und mein Bauch weh. Mein Fuß tut auch weh.",
+    "zh": "运动后我的手臂和肚子疼。我的脚也疼。",
+    "words": [
+     "der Arm",
+     "der Bauch",
+     "der Fuß"
+    ]
+   },
+   {
+    "t": "body",
+    "actors": "🧑‍🍳 🪥",
+    "de": "Ich wasche mein Haar. Mein Mund ist trocken, ich trinke Wasser.",
+    "zh": "我洗头发。我的嘴很干，我喝水。",
+    "words": [
+     "das Haar",
+     "der Mund"
+    ]
+   },
+   {
+    "t": "light",
+    "actors": "🧑‍🍳 💡",
+    "de": "Ich möchte das Licht ausmachen. Gute Nacht!",
+    "zh": "我想关灯。晚安！",
+    "words": [
+     "ausmachen"
+    ]
+   }
+  ]
+ }
+]
